@@ -1,0 +1,17 @@
+{
+  "version": "final_validator_integration_v2",
+  "date_frozen": "2026-08-17",
+  "reason": "Feasibility-aware correction to validator integration. The hard-validator policy is unchanged.",
+  "hard_validator_policy_version": "final_hard_validator_policy_v1",
+  "b0_class": "ValidatedLinearTBNegotiatorV2",
+  "b1_class": "ValidatedBidsOnlyOperatorV2",
+  "dynamic_language_class": "ValidatedDynamicLanguageAugmentedOperatorV2",
+  "behavior": {
+    "B1_language": "Preserve aspiration ranking; if all aspiration candidates are hard-invalid, continue to ranked rational fallback and release first hard-valid candidate.",
+    "B0": "Preserve original LinearTB candidate when hard-valid; otherwise select a hard-valid offer in the current aspiration band, or project to the feasible utility frontier."
+  },
+  "parameter_retuning": false,
+  "validator_policy_changed": false,
+  "pre_v2_checkpoint_backup": "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/results/final_canonical_evaluation_pre_validator_v2.csv",
+  "canonical_checkpoint": "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/results/final_canonical_evaluation_v1.csv"
+}

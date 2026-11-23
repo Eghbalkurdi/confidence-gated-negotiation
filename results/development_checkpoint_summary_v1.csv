@@ -1,0 +1,4 @@
+experiment,method,messages,delta_spearman,delta_kendall,delta_utility_mae,delta_weight_mae,gate_effect
+Truthful language,P,3,0.005847346161915401,0.004858758856590373,-0.000704513440431237,-0.00018527902805900304,accepted
+Corrupted language,A1,3,-0.00890212059343043,-0.008112637400168876,0.00018232373391961765,-0.0018284440948281785,not applicable
+Corrupted language,P,3,0.0,0.0,0.0,0.0,blocked

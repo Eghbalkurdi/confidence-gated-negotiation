@@ -1,0 +1,2 @@
+bin_lower,bin_upper,n,mean_confidence,empirical_accuracy,absolute_gap
+0.9,1.0,200,0.9858500000000001,0.905,0.08085000000000009

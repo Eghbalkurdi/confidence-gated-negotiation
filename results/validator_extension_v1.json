@@ -1,0 +1,71 @@
+{
+  "version": "validator_extension_v1",
+  "added_in_revision": true,
+  "rules_added": {
+    "stale_authoritative_state": "escalate",
+    "conflicting_commitment": "regenerate",
+    "unauthorized_action": "regenerate; escalate if no candidate is authorized",
+    "acceptance_check": "same rules applied to a provider offer before acceptance"
+  },
+  "existing_rules_unchanged": [
+    "domain_membership",
+    "provider_capacity"
+  ],
+  "test_parameters": {
+    "max_state_age_min": 5.0,
+    "test_provider_q_max_kw": 400
+  },
+  "simulation_context": "state age 0 min, no other commitments, authority spans the domain",
+  "tests_passed": 19,
+  "tests_total": 19,
+  "equivalence_pairs_checked": 356400,
+  "equivalence_mismatches": 0,
+  "reported_agreements_checked": 450,
+  "reported_agreements_failing": 0,
+  "reported_results_changed": false,
+  "reported_validator_counts_by_method": {
+    "A1_clean": {
+      "validator_candidate_checks": 25270,
+      "validator_rejections": 24278,
+      "validator_release_count": 992,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    },
+    "A1_corrupted": {
+      "validator_candidate_checks": 31083,
+      "validator_rejections": 30086,
+      "validator_release_count": 997,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    },
+    "B0": {
+      "validator_candidate_checks": 2061,
+      "validator_rejections": 559,
+      "validator_release_count": 1502,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    },
+    "B1": {
+      "validator_candidate_checks": 34981,
+      "validator_rejections": 33977,
+      "validator_release_count": 1004,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    },
+    "P_clean": {
+      "validator_candidate_checks": 25271,
+      "validator_rejections": 24279,
+      "validator_release_count": 992,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    },
+    "P_corrupted": {
+      "validator_candidate_checks": 34981,
+      "validator_rejections": 33977,
+      "validator_release_count": 1004,
+      "validator_invalid_release_count": 0,
+      "validator_no_valid_candidate_count": 0
+    }
+  },
+  "agents_modified": false
+}

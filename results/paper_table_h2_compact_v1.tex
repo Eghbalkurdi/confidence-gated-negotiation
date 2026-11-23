@@ -1,0 +1,28 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Robustness under corrupted language. P exactly reproduced B1 on
+all five opponent-model metrics, whereas ungated A1 was allowed to update
+from corrupted language.}
+\label{tab:h2-robustness}
+\small
+\begin{tabularx}{\textwidth}{@{}Xccc@{}}
+\toprule
+Metric &
+P corrupted vs.\ B1 &
+A1 corrupted vs.\ B1 $r_{rb}$ &
+A1 Holm $p$ \\
+\midrule
+Spearman $\rho$ & 75/75 ties & $0.943^{*}$ & $<10^{-6}$ \\
+Kendall $\tau$ & 75/75 ties & $0.729^{*}$ & $<10^{-6}$ \\
+Utility MAE & 75/75 ties & $-0.441^{*}$ & $0.010$ \\
+Issue-weight MAE & 75/75 ties & $-0.239$ & $1.000$ \\
+Preference regret & 75/75 ties & $0.273$ & $1.000$ \\\bottomrule
+\end{tabularx}
+
+\par\smallskip
+\footnotesize
+$^{*}$Holm-adjusted $p<0.05$ within the frozen 15-test H2 family.
+Positive $r_{rb}$ denotes better performance by A1 relative to B1 after
+metric-direction normalization.
+\end{table}

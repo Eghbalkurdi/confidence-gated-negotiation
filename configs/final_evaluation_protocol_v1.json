@@ -1,0 +1,151 @@
+{
+  "protocol_name": "final_evaluation_protocol_v1",
+  "development_freeze": "development_freeze_v1.json",
+  "development_provider_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "evaluation_provider_ids": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "n_unseen_providers": 25,
+  "severities": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "seeds": [
+    20260909,
+    20261019,
+    20261115,
+    20261209,
+    20261311,
+    20261409,
+    20261517,
+    20261617,
+    20261715,
+    20261817
+  ],
+  "n_seeds": 10,
+  "n_matched_scenarios": 750,
+  "methods": [
+    "B0",
+    "B1",
+    "A1",
+    "P"
+  ],
+  "language_conditions": {
+    "clean": [
+      "clean"
+    ],
+    "noninformative": [
+      "ambiguous",
+      "incomplete"
+    ],
+    "corrupted": [
+      "contradictory_with_bid",
+      "contradictory_with_history",
+      "incorrect_numeric"
+    ]
+  },
+  "hypotheses": {
+    "H1": {
+      "question": "Does language augmentation improve opponent-preference estimation over bids-only learning?",
+      "primary_comparison": "P vs B1 under clean language",
+      "primary_metrics": [
+        "spearman_rho",
+        "kendall_tau",
+        "utility_mae",
+        "weight_mae"
+      ]
+    },
+    "H2": {
+      "question": "Does confidence/consistency gating reduce damage from unreliable language?",
+      "primary_comparison": "P vs A1 under corrupted language",
+      "primary_metrics": [
+        "spearman_rho",
+        "utility_mae",
+        "invalid_language_update_rate"
+      ]
+    },
+    "H3": {
+      "question": "Does improved opponent modeling translate into better negotiation outcomes?",
+      "primary_comparison": "P vs B1 and A1",
+      "primary_metrics": [
+        "agreement_rate",
+        "rounds_to_agreement",
+        "operator_utility",
+        "provider_utility",
+        "social_welfare",
+        "flexibility_cost",
+        "unserved_energy"
+      ]
+    }
+  },
+  "primary_metrics": {
+    "extraction": [
+      "semantic_precision",
+      "semantic_recall",
+      "semantic_f1"
+    ],
+    "opponent_model": [
+      "spearman_rho",
+      "kendall_tau",
+      "utility_mae",
+      "weight_mae"
+    ],
+    "negotiation": [
+      "agreement_rate",
+      "rounds_to_agreement",
+      "operator_utility",
+      "provider_utility",
+      "social_welfare"
+    ],
+    "grid": [
+      "flexibility_cost",
+      "unserved_energy",
+      "invalid_offer_rate"
+    ],
+    "gate": [
+      "gate_decision_accuracy",
+      "invalid_language_update_rate"
+    ]
+  },
+  "secondary_metrics": [
+    "preference_regret",
+    "model_eval_distance",
+    "issue_weight_distance",
+    "extraction_confidence"
+  ],
+  "parameter_retuning_after_freeze": false,
+  "paired_evaluation": true,
+  "same_cached_llm_outputs_for_A1_and_P": true,
+  "statistical_unit_notes": "Repeated seeds and severities are nested within provider. Final uncertainty analysis should account for provider-level clustering rather than treating all runs as fully independent."
+}

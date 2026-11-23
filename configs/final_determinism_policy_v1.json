@@ -1,0 +1,19 @@
+{
+  "version": "final_determinism_policy_v1",
+  "canonical_seed": 20260909,
+  "historical_seed_identifiers": [
+    20260909,
+    20261019,
+    20261115,
+    20261209,
+    20261311,
+    20261409,
+    20261517,
+    20261617,
+    20261715,
+    20261817
+  ],
+  "reason": "Decision path audited as deterministic under active SAO configuration; historical seeds retained for reproducibility rather than inferential replication.",
+  "independent_inferential_unit": "provider_profile",
+  "repeated_factor": "severity"
+}

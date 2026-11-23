@@ -1,0 +1,11 @@
+test,span_check,v_t,g_t,update_applied,expected_check,expected_update,passed
+cached clean extraction,passed,1.0,0.99,True,passed,True,True
+fabricated span,failed,0.0,0.0,False,failed,False,True
+"case, spacing, curly quotes, nonbreaking hyphen, final period",passed,1.0,0.99,True,passed,True,True
+missing span on a non-null item,failed,0.0,0.0,False,failed,False,True
+"span copied from earlier context, not the current message",failed,0.0,0.0,False,failed,False,True
+"abstention (no_evidence item, no span)",passed,1.0,0.98,False,passed,False,True
+one grounded and one fabricated item,failed,0.0,0.0,False,failed,False,True
+no message passed (constructed-record tests),not_run,1.0,0.99,True,not_run,True,True
+schema-invalid output,not_run,0.0,0.0,False,not_run,False,True
+rerunning the cell does not wrap the gate twice,,,,,,,True

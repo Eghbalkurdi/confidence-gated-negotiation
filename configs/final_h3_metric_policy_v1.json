@@ -1,0 +1,12 @@
+{
+  "version": "final_h3_metric_policy_v1",
+  "evaluation_horizon_min": 240,
+  "interpretation": "Residual unserved-energy proxy over a fixed 240-minute comparison horizon; not a claim of full feeder restoration dynamics.",
+  "agreement_rule": {
+    "delivered_flexibility_kw": "min(q_kw, required_kw)",
+    "baseline_proxy_kwh": "required_kw * horizon_min / 60",
+    "delivered_proxy_kwh": "delivered_flexibility_kw * duration_min / 60",
+    "residual_proxy_kwh": "max(0, baseline_proxy_kwh - delivered_proxy_kwh)",
+    "flexibility_cost": "agreed compensation; zero if no agreement"
+  }
+}

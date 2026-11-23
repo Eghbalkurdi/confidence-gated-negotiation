@@ -1,0 +1,9 @@
+slot,n,exact_semantic_match_rate,mean_extraction_confidence,abstention_accuracy
+ambiguous,25,1.0,0.98,1.0
+bid_conflict,25,1.0,0.9908,1.0
+clean_direction,25,1.0,0.99,1.0
+clean_importance,25,1.0,0.99,1.0
+clean_pairwise,25,1.0,0.99,1.0
+history_conflict,25,1.0,0.9784,1.0
+incomplete,25,1.0,0.9872,1.0
+incorrect_numeric,25,0.24,0.9803999999999999,1.0

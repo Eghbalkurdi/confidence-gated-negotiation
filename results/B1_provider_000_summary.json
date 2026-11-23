@@ -1,0 +1,29 @@
+{
+  "method": "B1_bids_only",
+  "provider_id": 0,
+  "seed": 20260808,
+  "severity": "medium",
+  "provider_bids_observed": 29,
+  "target_utility": 0.8,
+  "learning_rate": 0.05,
+  "initial_weight_mae": 0.06130913134914814,
+  "final_weight_mae": 0.05834694308329567,
+  "spearman_rho": 0.7480146222763424,
+  "kendall_tau": 0.5524013288504497,
+  "utility_value_mae": 0.11984701086923535,
+  "true_optimum_utility": 0.9999999999999999,
+  "true_utility_of_B1_best_offer": 0.9634330833143265,
+  "preference_regret": 0.036566916685673356,
+  "estimated_weights": {
+    "q_kw": 0.24407562346829503,
+    "start_min": 0.2498794028034912,
+    "duration_min": 0.2597539926161764,
+    "compensation_eur": 0.24629098111203734
+  },
+  "true_weights": {
+    "q_kw": 0.12738173730170368,
+    "start_min": 0.3527656682297623,
+    "duration_min": 0.26336777387040355,
+    "compensation_eur": 0.2564848205981304
+  }
+}

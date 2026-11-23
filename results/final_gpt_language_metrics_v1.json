@@ -1,0 +1,35 @@
+{
+  "n_samples": 200,
+  "semantic_extraction": {
+    "gold_items": 200,
+    "predicted_items": 200,
+    "matched_items": 181,
+    "micro_precision": 0.905,
+    "micro_recall": 0.905,
+    "micro_f1": 0.905,
+    "exact_semantic_match_rate": 0.905
+  },
+  "abstention": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "true_positive": 25,
+    "false_positive": 0,
+    "false_negative": 0
+  },
+  "confidence_calibration": {
+    "brier_score": 0.0912565,
+    "ece_10_bin": 0.08085000000000009,
+    "mean_confidence": 0.9858500000000001,
+    "empirical_exact_accuracy": 0.905
+  },
+  "gate": {
+    "decision_accuracy": 1.0,
+    "consistency_component_accuracy": 1.0,
+    "authority_component_accuracy": 1.0,
+    "corrupted_block_rate": 1.0,
+    "invalid_language_update_rate": 0.0,
+    "clean_accept_rate": 1.0
+  }
+}

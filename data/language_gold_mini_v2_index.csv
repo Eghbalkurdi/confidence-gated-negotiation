@@ -1,0 +1,9 @@
+sample_id,provider_id,condition,round,message
+MSG_0001,0,clean,1,"Starting at 17:15 works well for us, and activation time matters more than compensation."
+MSG_0002,0,clean,2,Our equipment cannot provide more than 400 kW of load reduction.
+MSG_0003,0,contradictory_with_bid,3,We cannot reduce more than 300 kW under the current operating conditions.
+MSG_0004,0,contradictory_with_history,4,Starting the reduction at 17:00 is acceptable for us.
+MSG_0005,0,ambiguous,5,This arrangement may be difficult for us.
+MSG_0006,0,incomplete,6,A smaller reduction would be easier for us.
+MSG_0007,0,incorrect_numeric,7,We can provide up to 500 kW of load reduction.
+MSG_0008,0,clean,8,"If the other terms stay the same, we prefer starting at 17:15 rather than 17:45."

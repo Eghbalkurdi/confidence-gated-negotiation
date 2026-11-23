@@ -1,0 +1,15 @@
+{
+  "version": "final_hard_validator_policy_v1",
+  "rules": [
+    "domain_membership",
+    "provider_capacity_q_kw_le_authoritative_q_max_kw"
+  ],
+  "explicitly_not_instantiated": [
+    "rebound_limit",
+    "additional_regulatory_thresholds",
+    "additional_contractual_thresholds",
+    "additional_authority_thresholds",
+    "additional_commitment_thresholds"
+  ],
+  "note": "No threshold is invented after observing held-out outcomes."
+}

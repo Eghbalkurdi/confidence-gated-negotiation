@@ -1,0 +1,7 @@
+level,n,correct,abstained,confidence_mean,confidence_min,confidence_max,accepted,accuracy
+plain,20,20,0,0.991,0.99,1.0,20,1.0
+paraphrase,20,15,0,0.9795,0.91,0.99,15,0.75
+noisy,20,20,0,0.978,0.95,0.99,20,1.0
+hedged,20,20,0,0.8995,0.78,0.95,20,1.0
+buried,20,20,0,0.9894999999999999,0.98,0.99,20,1.0
+underspecified,20,20,20,0.9804999999999999,0.97,0.99,0,1.0

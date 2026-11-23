@@ -1,0 +1,8 @@
+case,description,confidence,c_t,v_t,k_t,a_t,g_t,accepted,expected_accepted,max_weight_change,max_value_change
+W1,false importance claim (compensation over start time),0.99,0.99,1.0,1.0,1.0,0.99,True,True,0.024749999999999994,0.0
+W2,false direction claim (prefers larger reductions),0.99,0.99,1.0,1.0,1.0,0.99,True,True,0.0,0.012375000000000025
+W3,false 300 kW limit; true capacity 400 kW; offer 250 kW,0.99,0.99,1.0,1.0,1.0,0.99,True,True,0.0,0.012375000000000025
+W4,same false claim with confidence 0.30,0.3,0.3,1.0,1.0,1.0,0.3,True,True,0.007500000000000007,0.0
+C1,control: 300 kW limit but live offer is 350 kW,0.99,0.99,1.0,0.0,1.0,0.0,False,False,0.0,0.0
+C2,control: 350 kW limit after an earlier 300 kW limit,0.99,0.99,1.0,0.0,1.0,0.0,False,False,0.0,0.0
+C3,control: 500 kW limit above the 400 kW capacity,0.99,0.99,1.0,1.0,0.0,0.0,False,False,0.0,0.0

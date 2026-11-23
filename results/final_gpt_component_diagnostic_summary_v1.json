@@ -1,0 +1,10 @@
+{
+  "primary_exact_semantic_accuracy": 0.905,
+  "core_semantic_exact_accuracy": 0.75,
+  "incorrect_numeric_core_accuracy": 1.0,
+  "incorrect_numeric_constraint_status_accuracy": 0.24,
+  "constraint_only_status_accuracy": 0.62,
+  "mean_confidence_primary_correct": 0.9865745856353593,
+  "mean_confidence_primary_mismatch": 0.9789473684210527,
+  "interpretation": "Primary metric remains unchanged. Secondary analysis isolates whether errors concern core extracted facts or constraint-status classification."
+}

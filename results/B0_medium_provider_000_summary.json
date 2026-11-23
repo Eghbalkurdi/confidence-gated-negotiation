@@ -1,0 +1,18 @@
+{
+  "method": "B0",
+  "provider_id": 0,
+  "seed": 20260808,
+  "severity": "medium",
+  "outage_line": 8,
+  "affected_load_mw": 0.6149999999999999,
+  "required_kw": 614.9999999999999,
+  "max_rounds": 30,
+  "agreement": true,
+  "final_step": 29,
+  "q_kw": 25,
+  "start_min": 30,
+  "duration_min": 120,
+  "compensation_eur": 60,
+  "operator_utility": 0.4403252032520325,
+  "provider_utility": 0.5831527425836381
+}

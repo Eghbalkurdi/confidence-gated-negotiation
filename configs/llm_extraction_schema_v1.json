@@ -1,0 +1,217 @@
+{
+  "$defs": {
+    "LLMExtractedEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_type": {
+          "enum": [
+            "issue_importance",
+            "preferred_direction",
+            "pairwise_preference",
+            "constraint",
+            "no_evidence"
+          ],
+          "title": "Evidence Type",
+          "type": "string"
+        },
+        "issue": {
+          "anyOf": [
+            {
+              "enum": [
+                "q_kw",
+                "start_min",
+                "duration_min",
+                "compensation_eur"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Issue"
+        },
+        "issue_1": {
+          "anyOf": [
+            {
+              "enum": [
+                "q_kw",
+                "start_min",
+                "duration_min",
+                "compensation_eur"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Issue 1"
+        },
+        "issue_2": {
+          "anyOf": [
+            {
+              "enum": [
+                "q_kw",
+                "start_min",
+                "duration_min",
+                "compensation_eur"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Issue 2"
+        },
+        "relation": {
+          "anyOf": [
+            {
+              "enum": [
+                "prefer_lower",
+                "prefer_higher",
+                "preferred_value",
+                "more_important_than",
+                "less_important_than",
+                "preferred_over",
+                "maximum",
+                "minimum"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relation"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "comparison_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Comparison Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "enum": [
+                "kW",
+                "minutes_after_16",
+                "minutes",
+                "EUR"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "constraint_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "soft",
+                "claimed_hard"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Constraint Status"
+        },
+        "evidence_span": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence Span"
+        },
+        "item_confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Item Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "evidence_type",
+        "item_confidence"
+      ],
+      "title": "LLMExtractedEvidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "sample_id": {
+      "title": "Sample Id",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/LLMExtractedEvidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "extraction_confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Extraction Confidence",
+      "type": "number"
+    },
+    "abstention_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Abstention Reason"
+    }
+  },
+  "required": [
+    "sample_id",
+    "evidence",
+    "extraction_confidence"
+  ],
+  "title": "LLMExtractionOutput",
+  "type": "object"
+}

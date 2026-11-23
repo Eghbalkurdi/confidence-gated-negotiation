@@ -1,0 +1,22 @@
+{
+  "H1": {
+    "status": "supported",
+    "basis": "Clean gated language improves four of five opponent-model metrics versus bids-only B1 after Holm correction; preference regret is not significant.",
+    "significant_better_metrics_vs_B1": 4,
+    "total_metrics": 5
+  },
+  "H2": {
+    "status": "strongly_supported_as_robustness_neutralization",
+    "basis": "Under corrupted language, the gated method applies zero language updates and reproduces B1 exactly on all five opponent-model metrics and all ten downstream H3 metrics.",
+    "exact_identity_opponent_model_metrics": 5,
+    "exact_identity_downstream_metrics": 10
+  },
+  "H3": {
+    "status": "partially_supported_with_tradeoffs",
+    "basis": "Against B1, clean gated language improves provider utility but reduces delivered flexibility kW after Holm correction; most other downstream metrics are not significant. Against B0, several negotiation and welfare outcomes improve, with a cost trade-off.",
+    "significant_better_metrics_vs_B1": 1,
+    "significant_worse_metrics_vs_B1": 1,
+    "significant_better_metrics_vs_B0": 4,
+    "significant_worse_metrics_vs_B0": 1
+  }
+}

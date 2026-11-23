@@ -1,0 +1,23 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Primary H1 comparison between confidence-gated clean language (P)
+and bids-only learning (B1). Positive mean improvement denotes better
+performance by P after accounting for the direction of each metric.}
+\label{tab:h1-opponent-model}
+\small
+\begin{tabularx}{\textwidth}{@{}Xccc@{}}
+\toprule
+Metric & Mean improvement & $r_{rb}$ & Holm $p$ \\
+\midrule
+Spearman $\rho$ & 0.0384 & $0.870^{*}$ & $<10^{-6}$ \\
+Kendall $\tau$ & 0.0220 & $0.669^{*}$ & $2.36\times10^{-6}$ \\
+Utility MAE & 0.000733 & $0.931^{*}$ & $<10^{-6}$ \\
+Issue-weight MAE & 0.0090 & $1.000^{*}$ & $<10^{-6}$ \\
+Preference regret & 0.0029 & $0.412$ & $0.271$ \\\bottomrule
+\end{tabularx}
+
+\par\smallskip
+\footnotesize
+$^{*}$Holm-adjusted $p<0.05$ within the frozen 15-test H1 family.
+\end{table}

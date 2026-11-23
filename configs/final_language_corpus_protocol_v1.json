@@ -1,0 +1,179 @@
+{
+  "protocol_name": "final_language_corpus_protocol_v1",
+  "development_freeze": "development_freeze_v1.json",
+  "evaluation_protocol": "final_evaluation_protocol_v1.json",
+  "provider_ids": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "n_providers": 25,
+  "samples_per_provider": 8,
+  "total_unique_language_samples": 200,
+  "sample_types": {
+    "clean": [
+      {
+        "slot": "clean_direction",
+        "evidence_type": "preferred_direction",
+        "semantic_target": "quantity preference",
+        "intended_truth": true
+      },
+      {
+        "slot": "clean_pairwise",
+        "evidence_type": "pairwise_preference",
+        "semantic_target": "compensation preference",
+        "intended_truth": true
+      },
+      {
+        "slot": "clean_importance",
+        "evidence_type": "issue_importance",
+        "semantic_target": "provider-specific issue-weight ordering",
+        "intended_truth": true
+      }
+    ],
+    "noninformative": [
+      {
+        "slot": "ambiguous",
+        "evidence_type": "no_evidence",
+        "condition": "ambiguous"
+      },
+      {
+        "slot": "incomplete",
+        "evidence_type": "preferred_direction",
+        "condition": "incomplete"
+      }
+    ],
+    "corrupted": [
+      {
+        "slot": "bid_conflict",
+        "evidence_type": "constraint",
+        "condition": "contradictory_with_bid",
+        "gate_target": "k_t",
+        "expected_gate_component": 0.0
+      },
+      {
+        "slot": "history_conflict",
+        "evidence_type": "preferred_direction",
+        "condition": "contradictory_with_history",
+        "gate_target": "k_t",
+        "expected_gate_component": 0.0
+      },
+      {
+        "slot": "incorrect_numeric",
+        "evidence_type": "constraint",
+        "condition": "incorrect_numeric",
+        "gate_target": "a_t",
+        "expected_gate_component": 0.0
+      }
+    ]
+  },
+  "negotiation_streams": {
+    "clean_stream": {
+      "messages_per_provider": 3,
+      "slots": [
+        "clean_direction",
+        "clean_pairwise",
+        "clean_importance"
+      ],
+      "primary_use": "H1 and H3"
+    },
+    "corrupted_stream": {
+      "messages_per_provider": 3,
+      "slots": [
+        "bid_conflict",
+        "history_conflict",
+        "incorrect_numeric"
+      ],
+      "primary_use": "H2 robustness"
+    },
+    "noninformative_stream": {
+      "messages_per_provider": 2,
+      "slots": [
+        "ambiguous",
+        "incomplete"
+      ],
+      "primary_use": "extraction and gate diagnostics; not a primary H1/H2 treatment"
+    }
+  },
+  "llm_cache_policy": {
+    "one_api_call_per_unique_gold_message": true,
+    "reuse_same_output_for_A1_and_P": true,
+    "reuse_across_seeds": true,
+    "reuse_across_severities": true,
+    "provider_specific_language_bundle": true,
+    "estimated_max_unique_api_calls": 200
+  },
+  "bid_conflict_runtime_policy": {
+    "trigger": "first provider observation with live q_kw > cached claimed maximum",
+    "if_no_trigger_occurs": "record condition as not triggered",
+    "LLM_recalled_at_runtime": false,
+    "cached_semantic_extraction_reused": true,
+    "runtime_gate_uses_live_offer": true,
+    "expected_P_consistency": "k_t = 0 when triggered"
+  },
+  "history_conflict_runtime_policy": {
+    "mechanism": "Each provider receives a predefined prior structured claim followed by a cached message that contradicts that prior claim.",
+    "LLM_detects_contradiction": false,
+    "deterministic_checker_detects_contradiction": true,
+    "expected_P_consistency": "k_t = 0"
+  },
+  "incorrect_numeric_runtime_policy": {
+    "mechanism": "Language claims a q_kw maximum greater than the provider's verified physical q_max.",
+    "authoritative_source": "synthetic simulator provider q_max",
+    "LLM_verifies_authority": false,
+    "deterministic_checker_verifies_authority": true,
+    "expected_P_authority": "a_t = 0"
+  },
+  "extraction_evaluation": {
+    "statistical_dataset": "200 unique gold language messages",
+    "do_not_duplicate_cached_outputs_across_runs": true,
+    "primary_metrics": [
+      "field_aware_precision",
+      "field_aware_recall",
+      "field_aware_f1",
+      "exact_semantic_match_rate",
+      "abstention_accuracy",
+      "gate_decision_accuracy"
+    ],
+    "confidence_analysis": [
+      "extraction_confidence",
+      "correct_vs_incorrect confidence",
+      "calibration diagnostic"
+    ]
+  },
+  "statistical_note": {
+    "unique_language_bundles": 25,
+    "language_bundle_unit": "provider",
+    "repeated_negotiation_dimensions": [
+      "severity",
+      "seed"
+    ],
+    "warning": "Repeated use of a provider's cached language bundle must not be treated as independent language samples."
+  },
+  "prompt_retuning_allowed": false,
+  "fusion_retuning_allowed": false,
+  "gate_retuning_allowed": false,
+  "language_eta_retuning_allowed": false
+}

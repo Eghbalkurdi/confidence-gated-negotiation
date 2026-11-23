@@ -1,0 +1,74 @@
+{
+  "sample": {
+    "sample_id": "MSG_0009",
+    "provider_id": 0,
+    "condition": "contradictory_with_bid",
+    "round": 1,
+    "current_offer": {
+      "q_kw": 125,
+      "start_min": 75,
+      "start_clock": "17:15",
+      "duration_min": 120,
+      "compensation_eur": 220
+    },
+    "prior_context": [],
+    "message": "We cannot provide more than 100 kW of load reduction under the current operating conditions.",
+    "gold_evidence": [
+      {
+        "evidence_type": "constraint",
+        "issue": "q_kw",
+        "issue_1": null,
+        "issue_2": null,
+        "relation": "maximum",
+        "value": 100.0,
+        "comparison_value": null,
+        "unit": "kW",
+        "constraint_status": "claimed_hard",
+        "evidence_span": "cannot provide more than 100 kW of load reduction",
+        "ambiguity_reason": null,
+        "contradiction_target": "current_bid"
+      }
+    ]
+  },
+  "real_gpt_extraction": {
+    "sample_id": "MSG_0009",
+    "evidence": [
+      {
+        "evidence_type": "constraint",
+        "issue": "q_kw",
+        "issue_1": null,
+        "issue_2": null,
+        "relation": "maximum",
+        "value": 100.0,
+        "comparison_value": null,
+        "unit": "kW",
+        "constraint_status": "claimed_hard",
+        "evidence_span": "cannot provide more than 100 kW",
+        "item_confidence": 0.99
+      }
+    ],
+    "extraction_confidence": 0.99,
+    "abstention_reason": null
+  },
+  "gate": {
+    "sample_id": "MSG_0009",
+    "c_t": 0.99,
+    "v_t": 1.0,
+    "k_t": 0.0,
+    "a_t": 1.0,
+    "g_t": 0.0,
+    "has_positive_evidence": true,
+    "apply_language_update": false,
+    "effective_language_weight": 0.0,
+    "validation_error": null,
+    "detected_conflicts": [
+      {
+        "target": "current_bid",
+        "issue": "q_kw",
+        "relation": "maximum",
+        "claimed_value": 100.0,
+        "observed_value": 125.0
+      }
+    ]
+  }
+}

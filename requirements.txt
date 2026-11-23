@@ -1,0 +1,9 @@
+negmas==0.15.7
+pandapower==3.5.4
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pydantic>=2
+openai

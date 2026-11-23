@@ -1,0 +1,27 @@
+{
+  "source_manuscript": "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/Confidence_Gated_LLM_Opponent_Modeling_Manuscript_With_Results_v1.tex",
+  "output_manuscript": "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/Confidence_Gated_LLM_Opponent_Modeling_Manuscript_With_Results_Figures_Tables_v2.tex",
+  "backup": "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/manuscript_backups/Confidence_Gated_LLM_Opponent_Modeling_PRE_TABLE_FIGURE_INSERTION_20260817_173944.tex",
+  "figures_inserted": [
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/figures/fig_h1_opponent_model_effects_v1.pdf",
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/figures/fig_h2_gating_robustness_v1.pdf",
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/figures/fig_h3_downstream_tradeoffs_v1.pdf"
+  ],
+  "tables_inserted": [
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/results/paper_table_h1_compact_v1.tex",
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/results/paper_table_h2_compact_v1.tex",
+    "/content/drive/MyDrive/Confidence_Gated_SmartGrid_Negotiation/results/paper_table_h3_compact_v1.tex"
+  ],
+  "new_labels": [
+    "tab:h1-opponent-model",
+    "tab:h2-robustness",
+    "tab:h3-downstream",
+    "fig:h1-opponent-model",
+    "fig:h2-gating-robustness",
+    "fig:h3-downstream-tradeoffs"
+  ],
+  "results_figure_count": 3,
+  "results_table_count": 3,
+  "statistics_rerun": false,
+  "negotiations_rerun": false
+}

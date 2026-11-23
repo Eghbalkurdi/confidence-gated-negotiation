@@ -1,0 +1,23 @@
+{
+  "audit_name": "unseen_pipeline_smoke_audit_v1",
+  "providers": [
+    5,
+    6
+  ],
+  "severities": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "seed": 20260909,
+  "methods": [
+    "B0",
+    "B1"
+  ],
+  "purpose": "technical pipeline validation only",
+  "evaluation_protocol_frozen_before_smoke": true,
+  "parameter_changes_after_smoke": false,
+  "results_used_for_tuning": false,
+  "providers_remain_in_final_evaluation": true,
+  "reason": "The final evaluation protocol was frozen before observing these smoke-test results. Excluding the providers after observing outcomes would itself constitute a post-hoc protocol change."
+}

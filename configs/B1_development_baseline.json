@@ -1,0 +1,34 @@
+{
+  "status": "development_frozen",
+  "method": "B1_bids_only_online",
+  "opponent_model_family": "POPPONENT-inspired synchronous adaptation",
+  "target_utility": 0.8,
+  "learning_rate": 0.05,
+  "initial_issue_weights": {
+    "q_kw": 0.25,
+    "start_min": 0.25,
+    "duration_min": 0.25,
+    "compensation_eur": 0.25
+  },
+  "initial_value_evaluation": 0.5,
+  "weight_normalization": true,
+  "number_of_issues": 4,
+  "issues": [
+    "q_kw",
+    "start_min",
+    "duration_min",
+    "compensation_eur"
+  ],
+  "negotiation_max_rounds": 30,
+  "operator_reserved_utility": 0.4,
+  "development_grid_severity": "medium",
+  "development_required_kw": 614.9999999999999,
+  "smoke_test_provider_count": 5,
+  "smoke_test_agreement_rate": 1.0,
+  "smoke_test_mean_spearman": 0.6761535917102315,
+  "smoke_test_median_spearman": 0.6758952014302136,
+  "smoke_test_worst_spearman": 0.5964938642033047,
+  "smoke_test_best_spearman": 0.7853080591859708,
+  "smoke_test_mean_preference_regret": 0.021074038913360883,
+  "providers_with_weight_mae_improvement": 2
+}

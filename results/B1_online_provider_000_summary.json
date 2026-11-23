@@ -1,0 +1,43 @@
+{
+  "method": "B1_bids_only_online",
+  "seed": 20260808,
+  "provider_id": 0,
+  "provider_q_max_kw": 400,
+  "severity": "medium",
+  "outage_line": 8,
+  "affected_load_mw": 0.6149999999999999,
+  "required_flexibility_kw": 614.9999999999999,
+  "max_rounds": 30,
+  "final_step": 23,
+  "number_of_offers": 45,
+  "operator_proposals": 23,
+  "provider_proposals": 22,
+  "provider_bids_learned": 22,
+  "agreement": true,
+  "agreement_q_kw": 400,
+  "agreement_start_min": 75,
+  "agreement_start_clock": "17:15",
+  "agreement_duration_min": 120,
+  "agreement_compensation_eur": 200,
+  "operator_utility": 0.5652032520325204,
+  "provider_utility": 0.9197593448108853,
+  "target_utility": 0.8,
+  "learning_rate": 0.05,
+  "initial_weight_mae": 0.06130913134914814,
+  "final_weight_mae": 0.05854869102200318,
+  "final_spearman_rho": 0.7055558337054187,
+  "best_spearman_rho": 0.7308574081704712,
+  "best_rho_at_observation": 16,
+  "final_estimated_weights": {
+    "q_kw": 0.2444791193457101,
+    "start_min": 0.24790680133274476,
+    "duration_min": 0.2605084696696187,
+    "compensation_eur": 0.24710560965192646
+  },
+  "true_weights": {
+    "q_kw": 0.12738173730170368,
+    "start_min": 0.3527656682297623,
+    "duration_min": 0.26336777387040355,
+    "compensation_eur": 0.2564848205981304
+  }
+}

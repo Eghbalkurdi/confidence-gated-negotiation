@@ -1,0 +1,4 @@
+severity,line_index,unsupplied_buses,affected_load_mw,target_quantile_mw
+low,13,4,0.27,0.27
+medium,8,9,0.6149999999999999,0.585
+high,6,11,0.8750000000000001,0.8862500000000001

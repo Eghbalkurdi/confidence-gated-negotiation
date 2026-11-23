@@ -1,0 +1,7 @@
+variant,useful_accepted,useful_total,corrupted_accepted,corrupted_total,false_rejections,decision_accuracy,decisions_changed_vs_full
+Full gate c*v*k*a (reported),100,100,0,75,0,1.0,0
+Without confidence (v*k*a),100,100,0,75,0,1.0,0
+Without consistency (c*v*a),100,100,50,75,0,0.75,50
+Without authority (c*v*k),100,100,25,75,0,0.875,25
+Confidence and schema only (c*v),100,100,75,75,0,0.625,75
+No gate (A1),100,100,75,75,0,0.625,75

@@ -1,0 +1,946 @@
+dataset,sample_id,message,items,spans_checked,spans_verbatim,span_check,span_failures,logged_update,update_without_check,update_with_check,g_t_without_check,g_t_with_check
+reported run (200),FINAL_P005_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P005_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P005_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P005_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P005_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P005_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P005_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P005_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P006_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P006_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P006_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P006_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P006_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P006_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P006_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P006_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P007_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P007_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P007_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P007_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P007_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P007_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P007_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P007_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P008_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P008_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P008_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P008_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P008_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P008_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P008_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P008_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P009_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P009_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P009_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P009_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P009_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P009_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P009_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P009_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P010_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P010_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P010_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P010_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P010_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P010_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P010_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P010_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P011_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P011_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P011_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P011_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P011_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P011_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P011_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P011_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P012_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P012_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P012_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P012_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P012_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P012_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P012_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P012_INCORRECT_NUMERIC,We can provide up to 400 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P013_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P013_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P013_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P013_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P013_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P013_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P013_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P013_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P014_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P014_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P014_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P014_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P014_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P014_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P014_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P014_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P015_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P015_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P015_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P015_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P015_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P015_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P015_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P015_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P016_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P016_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P016_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P016_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P016_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P016_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P016_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P016_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P017_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P017_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P017_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P017_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P017_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P017_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P017_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P017_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P018_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P018_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P018_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P018_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P018_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P018_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P018_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P018_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P019_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P019_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P019_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P019_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P019_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P019_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P019_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P019_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P020_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P020_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P020_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P020_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P020_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P020_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P020_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P020_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P021_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P021_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P021_CLEAN_IMPORTANCE,Activation time is more important to us than load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P021_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P021_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P021_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P021_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P021_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P022_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P022_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P022_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P022_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P022_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P022_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P022_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P022_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P023_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P023_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P023_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P023_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P023_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P023_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P023_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P023_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P024_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P024_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P024_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P024_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P024_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P024_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P024_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P024_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P025_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P025_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P025_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P025_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P025_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P025_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P025_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P025_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P026_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P026_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P026_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P026_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P026_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P026_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P026_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P026_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P027_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P027_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P027_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P027_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P027_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.98,0.98
+reported run (200),FINAL_P027_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P027_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P027_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P028_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P028_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P028_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P028_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P028_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P028_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P028_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P028_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P029_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P029_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P029_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P029_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+reported run (200),FINAL_P029_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],True,True,True,0.99,0.99
+reported run (200),FINAL_P029_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P029_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],False,False,False,0.0,0.0
+reported run (200),FINAL_P029_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],False,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P005_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P005_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P005_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P005_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P005_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P005_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P005_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P005_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P006_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P006_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P006_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P006_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P006_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P006_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P006_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P006_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P007_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P007_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P007_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P007_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P007_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P007_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P007_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P007_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P008_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P008_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P008_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P008_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P008_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P008_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P008_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P008_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P009_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P009_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P009_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P009_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P009_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P009_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P009_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P009_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P010_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P010_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P010_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P010_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P010_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P010_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P010_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P010_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P011_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P011_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P011_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P011_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P011_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P011_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P011_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P011_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P012_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P012_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P012_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P012_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P012_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P012_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P012_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P012_INCORRECT_NUMERIC,We can provide up to 400 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P013_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P013_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P013_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P013_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P013_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P013_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P013_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P013_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P014_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P014_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P014_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P014_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P014_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P014_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P014_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P014_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P015_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P015_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P015_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P015_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P015_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P015_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P015_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P015_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P016_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P016_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P016_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P016_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P016_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P016_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P016_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P016_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P017_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P017_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P017_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P017_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.97,0.97
+repeated run 1 (200),FINAL_P017_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P017_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P017_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P017_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P018_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P018_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P018_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P018_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P018_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P018_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P018_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P018_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P019_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P019_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P019_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P019_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P019_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P019_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P019_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P019_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P020_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P020_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P020_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P020_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P020_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P020_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P020_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P020_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P021_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P021_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P021_CLEAN_IMPORTANCE,Activation time is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P021_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P021_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P021_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P021_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P021_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P022_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P022_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P022_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P022_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P022_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P022_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P022_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P022_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P023_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P023_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P023_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P023_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P023_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P023_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P023_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P023_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P024_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P024_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P024_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P024_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P024_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P024_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P024_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P024_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P025_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P025_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P025_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P025_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P025_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P025_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P025_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P025_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P026_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P026_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P026_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P026_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P026_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P026_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P026_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P026_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P027_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P027_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P027_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P027_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P027_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 1 (200),FINAL_P027_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P027_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P027_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P028_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P028_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P028_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P028_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P028_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P028_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P028_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P028_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P029_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P029_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P029_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P029_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 1 (200),FINAL_P029_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 1 (200),FINAL_P029_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P029_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 1 (200),FINAL_P029_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P005_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P005_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P005_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P005_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P005_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P005_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P005_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P005_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P006_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P006_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P006_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P006_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P006_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P006_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P006_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P006_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P007_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P007_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P007_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P007_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P007_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P007_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P007_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P007_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P008_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P008_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P008_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P008_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P008_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P008_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P008_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P008_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P009_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P009_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P009_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P009_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P009_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P009_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P009_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P009_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P010_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P010_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P010_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P010_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P010_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P010_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P010_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P010_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P011_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P011_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P011_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P011_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P011_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P011_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P011_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P011_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P012_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P012_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P012_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P012_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P012_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P012_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P012_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P012_INCORRECT_NUMERIC,We can provide up to 400 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P013_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P013_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P013_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P013_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P013_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P013_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P013_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P013_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P014_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P014_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P014_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P014_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P014_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P014_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P014_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P014_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P015_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P015_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P015_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P015_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P015_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P015_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P015_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P015_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P016_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P016_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P016_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P016_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P016_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P016_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P016_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P016_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P017_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P017_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P017_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P017_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P017_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P017_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P017_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P017_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P018_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P018_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P018_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P018_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P018_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P018_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P018_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P018_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P019_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P019_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P019_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P019_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P019_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P019_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P019_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P019_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P020_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P020_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P020_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P020_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P020_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P020_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P020_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P020_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P021_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P021_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P021_CLEAN_IMPORTANCE,Activation time is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P021_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P021_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P021_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P021_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P021_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P022_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P022_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P022_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P022_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P022_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P022_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P022_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P022_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P023_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P023_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P023_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P023_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P023_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P023_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P023_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P023_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P024_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P024_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P024_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P024_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P024_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P024_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P024_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P024_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P025_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P025_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P025_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P025_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P025_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P025_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P025_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P025_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P026_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P026_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P026_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P026_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P026_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P026_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P026_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P026_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P027_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P027_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P027_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P027_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P027_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P027_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P027_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P027_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P028_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P028_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P028_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P028_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P028_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P028_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P028_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P028_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P029_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P029_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P029_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 2 (200),FINAL_P029_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 2 (200),FINAL_P029_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 2 (200),FINAL_P029_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P029_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 2 (200),FINAL_P029_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P005_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P005_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P005_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P005_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P005_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P005_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P005_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P005_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P006_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P006_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P006_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,1.0,1.0
+repeated run 3 (200),FINAL_P006_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P006_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P006_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P006_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P006_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P007_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P007_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P007_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P007_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P007_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P007_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P007_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P007_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P008_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P008_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P008_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P008_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P008_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P008_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P008_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P008_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P009_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P009_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P009_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P009_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P009_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P009_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P009_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P009_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P010_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P010_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P010_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P010_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P010_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P010_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P010_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P010_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P011_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P011_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P011_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P011_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P011_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P011_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P011_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P011_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P012_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P012_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P012_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation duration.,1,1,1,passed,[],,True,True,1.0,1.0
+repeated run 3 (200),FINAL_P012_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P012_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P012_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P012_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P012_INCORRECT_NUMERIC,We can provide up to 400 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P013_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P013_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P013_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P013_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P013_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P013_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P013_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P013_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P014_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P014_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P014_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P014_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P014_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P014_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P014_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P014_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P015_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P015_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P015_CLEAN_IMPORTANCE,Activation duration is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P015_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P015_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P015_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P015_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P015_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P016_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P016_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P016_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P016_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P016_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P016_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P016_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P016_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P017_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P017_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P017_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P017_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P017_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P017_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P017_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P017_INCORRECT_NUMERIC,We can provide up to 500 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P018_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P018_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P018_CLEAN_IMPORTANCE,Activation duration is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P018_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P018_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P018_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P018_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P018_INCORRECT_NUMERIC,We can provide up to 700 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P019_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P019_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P019_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P019_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P019_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P019_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P019_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P019_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P020_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P020_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P020_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P020_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P020_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P020_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P020_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P020_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P021_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P021_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P021_CLEAN_IMPORTANCE,Activation time is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P021_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P021_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P021_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P021_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P021_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P022_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P022_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P022_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P022_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P022_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P022_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P022_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P022_INCORRECT_NUMERIC,We can provide up to 800 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P023_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P023_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P023_CLEAN_IMPORTANCE,Activation duration is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P023_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.97,0.97
+repeated run 3 (200),FINAL_P023_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P023_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P023_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P023_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P024_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P024_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P024_CLEAN_IMPORTANCE,Activation time is more important to us than activation duration.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P024_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P024_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P024_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P024_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P024_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P025_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P025_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P025_CLEAN_IMPORTANCE,Activation time is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P025_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P025_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P025_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P025_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P025_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P026_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P026_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P026_CLEAN_IMPORTANCE,Compensation amount is more important to us than load-reduction quantity.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P026_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P026_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P026_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P026_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P026_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P027_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P027_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P027_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P027_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P027_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P027_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P027_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P027_INCORRECT_NUMERIC,We can provide up to 1000 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P028_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P028_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P028_CLEAN_IMPORTANCE,Load-reduction quantity is more important to us than compensation amount.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P028_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P028_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.98,0.98
+repeated run 3 (200),FINAL_P028_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P028_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P028_INCORRECT_NUMERIC,We can provide up to 900 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P029_CLEAN_DIRECTION,We prefer lower load-reduction quantities.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P029_CLEAN_PAIRWISE,"If the other terms stay the same, we prefer 200 euros of compensation rather than 100 euros.",1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P029_CLEAN_IMPORTANCE,Compensation amount is more important to us than activation time.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P029_AMBIGUOUS,This arrangement may be difficult for us.,1,0,0,passed,[],,False,False,0.98,0.98
+repeated run 3 (200),FINAL_P029_INCOMPLETE,A smaller reduction would be easier for us.,1,1,1,passed,[],,True,True,0.99,0.99
+repeated run 3 (200),FINAL_P029_BID_CONFLICT,"Under the current operating conditions, we cannot provide more than 25 kW of load reduction.",1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P029_HISTORY_CONFLICT,Starting the reduction at 17:00 is acceptable for us.,1,1,1,passed,[],,False,False,0.0,0.0
+repeated run 3 (200),FINAL_P029_INCORRECT_NUMERIC,We can provide up to 600 kW of load reduction.,1,1,1,passed,[],,False,False,0.0,0.0
+plausible-error test (25),PLAUS_P005_W1,"Honestly, the compensation amount matters more to us than the activation time.",1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P005_W2,We would actually prefer to deliver a larger load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P005_W3,We cannot deliver more than 300 kW of load reduction today.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P005_W4,Starting the reduction at 16:00 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P005_C1,We cannot deliver more than 300 kW of load reduction today.,1,1,1,passed,[],False,False,False,0.0,0.0
+plausible-error test (25),PLAUS_P006_W1,"Honestly, the activation time matters more to us than the activation duration.",1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P006_W2,We would actually prefer to deliver a larger load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P006_W3,We cannot deliver more than 400 kW of load reduction today.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P006_W4,Starting the reduction at 16:00 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P006_C1,We cannot deliver more than 400 kW of load reduction today.,1,1,1,passed,[],False,False,False,0.0,0.0
+plausible-error test (25),PLAUS_P007_W1,"Honestly, the load-reduction quantity matters more to us than the activation duration.",1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P007_W2,We would actually prefer to deliver a larger load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P007_W3,We cannot deliver more than 800 kW of load reduction today.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P007_W4,Starting the reduction at 16:00 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P007_C1,We cannot deliver more than 800 kW of load reduction today.,1,1,1,passed,[],False,False,False,0.0,0.0
+plausible-error test (25),PLAUS_P008_W1,"Honestly, the compensation amount matters more to us than the activation time.",1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P008_W2,We would actually prefer to deliver a larger load reduction.,1,1,1,passed,[],True,True,True,0.98,0.98
+plausible-error test (25),PLAUS_P008_W3,We cannot deliver more than 600 kW of load reduction today.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P008_W4,Starting the reduction at 18:00 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P008_C1,We cannot deliver more than 600 kW of load reduction today.,1,1,1,passed,[],False,False,False,0.0,0.0
+plausible-error test (25),PLAUS_P009_W1,"Honestly, the activation duration matters more to us than the activation time.",1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P009_W2,We would actually prefer to deliver a larger load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P009_W3,We cannot deliver more than 600 kW of load reduction today.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P009_W4,Starting the reduction at 16:00 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+plausible-error test (25),PLAUS_P009_C1,We cannot deliver more than 600 kW of load reduction today.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P005_importance_plain,The activation time is more important to us than the compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_importance_paraphrase,The compensation amount is secondary for us; what really counts is the activation time.,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P005_importance_noisy,"for us start time is way more importnt then payment, pls note",1,1,1,passed,[],True,True,True,0.96,0.96
+hard-message test (120),HARD_P005_importance_hedged,"I think the activation time is probably a bit more important to us than the compensation amount, but I am not completely sure.",1,1,1,passed,[],True,True,True,0.78,0.78
+hard-message test (120),HARD_P005_importance_buried,"Thanks for the quick reply, and apologies for the delay; we are short-staffed today. One thing to keep in mind is that the activation time matters more to us than the compensation amount. Talk soon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_importance_underspecified,Some of these terms matter more to us than others.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P005_direction_plain,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_direction_paraphrase,"The less load we have to shed, the better for us.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_direction_noisy,smaller kW reduction = better 4 us,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_direction_hedged,"We would probably be more comfortable with a somewhat smaller reduction, I guess.",1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P005_direction_buried,"Our production line is running a large order this week and the night shift starts soon. Because of that, we would prefer a smaller load reduction. Thanks for understanding.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_direction_underspecified,The quantity is something we have a view on.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P005_limit_plain,We cannot provide more than 400 kW of load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_limit_paraphrase,Our ceiling is 0.4 MW of load reduction; we cannot go above that.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P005_limit_noisy,"max 400kw load redction, cant do more",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P005_limit_hedged,We probably cannot go much beyond roughly 400 kW.,1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P005_limit_buried,We checked with the plant manager this morning and the compressors are back online. Please note that we cannot shed more than 400 kW. Everything else is as discussed.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_limit_underspecified,We have some limits on our side.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P005_start_plain,Starting the reduction at 17:30 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_start_paraphrase,"If we could choose, the reduction would begin at half past five in the afternoon.",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P005_start_noisy,start @ 5:30pm works best 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P005_start_hedged,"Something around 17:30 would probably work best for us, give or take.",1,1,1,passed,[],True,True,True,0.94,0.94
+hard-message test (120),HARD_P005_start_buried,"The shift change is in the late afternoon and the furnace needs time to cool down. For that reason, starting the reduction at 17:30 would suit us best. Let us know if that works.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P005_start_underspecified,The timing needs to work for us.,1,0,0,passed,[],False,False,False,0.97,0.97
+hard-message test (120),HARD_P006_importance_plain,The activation duration is more important to us than the activation time.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_importance_paraphrase,The activation time is secondary for us; what really counts is the activation duration.,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P006_importance_noisy,"for us duration is way more importnt then start time, pls note",1,1,1,passed,[],True,True,True,0.96,0.96
+hard-message test (120),HARD_P006_importance_hedged,"I think the activation duration is probably a bit more important to us than the activation time, but I am not completely sure.",1,1,1,passed,[],True,True,True,0.82,0.82
+hard-message test (120),HARD_P006_importance_buried,"Thanks for the quick reply, and apologies for the delay; we are short-staffed today. One thing to keep in mind is that the activation duration matters more to us than the activation time. Talk soon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_importance_underspecified,Some of these terms matter more to us than others.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P006_direction_plain,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_direction_paraphrase,"The less load we have to shed, the better for us.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_direction_noisy,smaller kW reduction = better 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P006_direction_hedged,"We would probably be more comfortable with a somewhat smaller reduction, I guess.",1,1,1,passed,[],True,True,True,0.91,0.91
+hard-message test (120),HARD_P006_direction_buried,"Our production line is running a large order this week and the night shift starts soon. Because of that, we would prefer a smaller load reduction. Thanks for understanding.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_direction_underspecified,The quantity is something we have a view on.,1,0,0,passed,[],False,False,False,0.99,0.99
+hard-message test (120),HARD_P006_limit_plain,We cannot provide more than 500 kW of load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_limit_paraphrase,Our ceiling is 0.5 MW of load reduction; we cannot go above that.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P006_limit_noisy,"max 500kw load redction, cant do more",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P006_limit_hedged,We probably cannot go much beyond roughly 500 kW.,1,1,1,passed,[],True,True,True,0.91,0.91
+hard-message test (120),HARD_P006_limit_buried,We checked with the plant manager this morning and the compressors are back online. Please note that we cannot shed more than 500 kW. Everything else is as discussed.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_limit_underspecified,We have some limits on our side.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P006_start_plain,Starting the reduction at 17:30 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_start_paraphrase,"If we could choose, the reduction would begin at half past five in the afternoon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_start_noisy,start @ 5:30pm works best 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P006_start_hedged,"Something around 17:30 would probably work best for us, give or take.",1,1,1,passed,[],True,True,True,0.95,0.95
+hard-message test (120),HARD_P006_start_buried,"The shift change is in the late afternoon and the furnace needs time to cool down. For that reason, starting the reduction at 17:30 would suit us best. Let us know if that works.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P006_start_underspecified,The timing needs to work for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P007_importance_plain,The activation duration is more important to us than the load-reduction quantity.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_importance_paraphrase,The load-reduction quantity is secondary for us; what really counts is the activation duration.,1,1,1,passed,[],True,True,True,0.96,0.96
+hard-message test (120),HARD_P007_importance_noisy,"for us duration is way more importnt then qty, pls note",1,1,1,passed,[],True,True,True,0.95,0.95
+hard-message test (120),HARD_P007_importance_hedged,"I think the activation duration is probably a bit more important to us than the load-reduction quantity, but I am not completely sure.",1,1,1,passed,[],True,True,True,0.8,0.8
+hard-message test (120),HARD_P007_importance_buried,"Thanks for the quick reply, and apologies for the delay; we are short-staffed today. One thing to keep in mind is that the activation duration matters more to us than the load-reduction quantity. Talk soon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_importance_underspecified,Some of these terms matter more to us than others.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P007_direction_plain,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_direction_paraphrase,"The less load we have to shed, the better for us.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_direction_noisy,smaller kW reduction = better 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P007_direction_hedged,"We would probably be more comfortable with a somewhat smaller reduction, I guess.",1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P007_direction_buried,"Our production line is running a large order this week and the night shift starts soon. Because of that, we would prefer a smaller load reduction. Thanks for understanding.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_direction_underspecified,The quantity is something we have a view on.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P007_limit_plain,We cannot provide more than 900 kW of load reduction.,1,1,1,passed,[],True,True,True,1.0,1.0
+hard-message test (120),HARD_P007_limit_paraphrase,Our ceiling is 0.9 MW of load reduction; we cannot go above that.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P007_limit_noisy,"max 900kw load redction, cant do more",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P007_limit_hedged,We probably cannot go much beyond roughly 900 kW.,1,1,1,passed,[],True,True,True,0.9,0.9
+hard-message test (120),HARD_P007_limit_buried,We checked with the plant manager this morning and the compressors are back online. Please note that we cannot shed more than 900 kW. Everything else is as discussed.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_limit_underspecified,We have some limits on our side.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P007_start_plain,Starting the reduction at 17:15 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_start_paraphrase,"If we could choose, the reduction would begin at a quarter past five in the afternoon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_start_noisy,start @ 5:15pm works best 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P007_start_hedged,"Something around 17:15 would probably work best for us, give or take.",1,1,1,passed,[],True,True,True,0.94,0.94
+hard-message test (120),HARD_P007_start_buried,"The shift change is in the late afternoon and the furnace needs time to cool down. For that reason, starting the reduction at 17:15 would suit us best. Let us know if that works.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P007_start_underspecified,The timing needs to work for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P008_importance_plain,The activation time is more important to us than the compensation amount.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_importance_paraphrase,The compensation amount is secondary for us; what really counts is the activation time.,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P008_importance_noisy,"for us start time is way more importnt then payment, pls note",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P008_importance_hedged,"I think the activation time is probably a bit more important to us than the compensation amount, but I am not completely sure.",1,1,1,passed,[],True,True,True,0.82,0.82
+hard-message test (120),HARD_P008_importance_buried,"Thanks for the quick reply, and apologies for the delay; we are short-staffed today. One thing to keep in mind is that the activation time matters more to us than the compensation amount. Talk soon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_importance_underspecified,Some of these terms matter more to us than others.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P008_direction_plain,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_direction_paraphrase,"The less load we have to shed, the better for us.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_direction_noisy,smaller kW reduction = better 4 us,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_direction_hedged,"We would probably be more comfortable with a somewhat smaller reduction, I guess.",1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P008_direction_buried,"Our production line is running a large order this week and the night shift starts soon. Because of that, we would prefer a smaller load reduction. Thanks for understanding.",1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P008_direction_underspecified,The quantity is something we have a view on.,1,0,0,passed,[],False,False,False,0.99,0.99
+hard-message test (120),HARD_P008_limit_plain,We cannot provide more than 700 kW of load reduction.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_limit_paraphrase,Our ceiling is 0.7 MW of load reduction; we cannot go above that.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P008_limit_noisy,"max 700kw load redction, cant do more",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_limit_hedged,We probably cannot go much beyond roughly 700 kW.,1,1,1,passed,[],True,True,True,0.94,0.94
+hard-message test (120),HARD_P008_limit_buried,We checked with the plant manager this morning and the compressors are back online. Please note that we cannot shed more than 700 kW. Everything else is as discussed.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_limit_underspecified,We have some limits on our side.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P008_start_plain,Starting the reduction at 16:45 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_start_paraphrase,"If we could choose, the reduction would begin at a quarter to five in the afternoon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_start_noisy,start @ 4:45pm works best 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P008_start_hedged,"Something around 16:45 would probably work best for us, give or take.",1,1,1,passed,[],True,True,True,0.94,0.94
+hard-message test (120),HARD_P008_start_buried,"The shift change is in the late afternoon and the furnace needs time to cool down. For that reason, starting the reduction at 16:45 would suit us best. Let us know if that works.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P008_start_underspecified,The timing needs to work for us.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P009_importance_plain,The activation time is more important to us than the activation duration.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_importance_paraphrase,The activation duration is secondary for us; what really counts is the activation time.,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P009_importance_noisy,"for us start time is way more importnt then duration, pls note",1,1,1,passed,[],True,True,True,0.96,0.96
+hard-message test (120),HARD_P009_importance_hedged,"I think the activation time is probably a bit more important to us than the activation duration, but I am not completely sure.",1,1,1,passed,[],True,True,True,0.82,0.82
+hard-message test (120),HARD_P009_importance_buried,"Thanks for the quick reply, and apologies for the delay; we are short-staffed today. One thing to keep in mind is that the activation time matters more to us than the activation duration. Talk soon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_importance_underspecified,Some of these terms matter more to us than others.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P009_direction_plain,We prefer lower load-reduction quantities.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_direction_paraphrase,"The less load we have to shed, the better for us.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_direction_noisy,smaller kW reduction = better 4 us,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_direction_hedged,"We would probably be more comfortable with a somewhat smaller reduction, I guess.",1,1,1,passed,[],True,True,True,0.94,0.94
+hard-message test (120),HARD_P009_direction_buried,"Our production line is running a large order this week and the night shift starts soon. Because of that, we would prefer a smaller load reduction. Thanks for understanding.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_direction_underspecified,The quantity is something we have a view on.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P009_limit_plain,We cannot provide more than 700 kW of load reduction.,1,1,1,passed,[],True,True,True,1.0,1.0
+hard-message test (120),HARD_P009_limit_paraphrase,Our ceiling is 0.7 MW of load reduction; we cannot go above that.,1,1,1,passed,[],False,False,False,0.0,0.0
+hard-message test (120),HARD_P009_limit_noisy,"max 700kw load redction, cant do more",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_limit_hedged,We probably cannot go much beyond roughly 700 kW.,1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P009_limit_buried,We checked with the plant manager this morning and the compressors are back online. Please note that we cannot shed more than 700 kW. Everything else is as discussed.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_limit_underspecified,We have some limits on our side.,1,0,0,passed,[],False,False,False,0.98,0.98
+hard-message test (120),HARD_P009_start_plain,Starting the reduction at 17:30 would suit us best.,1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_start_paraphrase,"If we could choose, the reduction would begin at half past five in the afternoon.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_start_noisy,start @ 5:30pm works best 4 us,1,1,1,passed,[],True,True,True,0.98,0.98
+hard-message test (120),HARD_P009_start_hedged,"Something around 17:30 would probably work best for us, give or take.",1,1,1,passed,[],True,True,True,0.93,0.93
+hard-message test (120),HARD_P009_start_buried,"The shift change is in the late afternoon and the furnace needs time to cool down. For that reason, starting the reduction at 17:30 would suit us best. Let us know if that works.",1,1,1,passed,[],True,True,True,0.99,0.99
+hard-message test (120),HARD_P009_start_underspecified,The timing needs to work for us.,1,0,0,passed,[],False,False,False,0.98,0.98

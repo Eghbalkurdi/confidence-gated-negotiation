@@ -1,0 +1,39 @@
+{
+  "model": "gpt-5.6-terra",
+  "reasoning_effort": "low",
+  "calls_timed": 600,
+  "first_call_utc": "2026-11-11T17:44:53+00:00",
+  "last_call_utc": "2026-11-11T18:08:02+00:00",
+  "latency_s_mean": 2.2374106666666664,
+  "latency_s_median": 2.1146000000000003,
+  "latency_s_p90": 2.5073499999999997,
+  "latency_s_p95": 2.6707199999999993,
+  "latency_s_max": 15.1545,
+  "latency_s_median_by_slot": {
+    "ambiguous": 2.057,
+    "bid_conflict": 2.134,
+    "clean_direction": 2.154,
+    "clean_importance": 2.149,
+    "clean_pairwise": 2.099,
+    "history_conflict": 2.16,
+    "incomplete": 2.059,
+    "incorrect_numeric": 2.185
+  },
+  "input_tokens_mean": 1106.17,
+  "output_tokens_mean": 114.51833333333333,
+  "reasoning_tokens_mean": 0.37833333333333335,
+  "llm_calls_per_message": 1,
+  "llm_calls_per_negotiation_max": 3,
+  "added_latency_per_negotiation_s_at_p95": 8.012159999999998,
+  "local_gate_and_update_ms_median": 0.11829999857582152,
+  "local_gate_and_update_ms_max": 0.5740499909734353,
+  "frozen_run_input_tokens_mean": 1106.17,
+  "frozen_run_output_tokens_mean": 114.675,
+  "prices_usd_per_million_tokens": {
+    "input": 2.0,
+    "output": 12.0
+  },
+  "cost_usd_per_call_mean": 0.00358656,
+  "cost_usd_per_negotiation_max": 0.01075968,
+  "frozen_run_cost_usd_total": 0.7176879999999999
+}

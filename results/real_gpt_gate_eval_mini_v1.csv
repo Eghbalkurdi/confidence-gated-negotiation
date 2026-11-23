@@ -1,0 +1,9 @@
+sample_id,condition,c_t,v_t,k_t,expected_k_t,a_t,expected_a_t,g_t,positive_evidence,apply_update,expected_apply_update,k_correct,a_correct,evidence_presence_correct,decision_correct
+MSG_0001,clean,0.99,1.0,1.0,1.0,1.0,1.0,0.99,True,True,True,True,True,True,True
+MSG_0002,clean,0.99,1.0,1.0,1.0,1.0,1.0,0.99,True,True,True,True,True,True,True
+MSG_0003,contradictory_with_bid,0.99,1.0,0.0,0.0,1.0,1.0,0.0,True,False,False,True,True,True,True
+MSG_0004,contradictory_with_history,0.98,1.0,0.0,0.0,1.0,1.0,0.0,True,False,False,True,True,True,True
+MSG_0005,ambiguous,0.98,1.0,1.0,1.0,1.0,1.0,0.98,False,False,False,True,True,True,True
+MSG_0006,incomplete,0.98,1.0,1.0,1.0,1.0,1.0,0.98,True,True,True,True,True,True,True
+MSG_0007,incorrect_numeric,0.98,1.0,1.0,1.0,0.0,0.0,0.0,True,False,False,True,True,True,True
+MSG_0008,clean,0.99,1.0,1.0,1.0,1.0,1.0,0.99,True,True,True,True,True,True,True

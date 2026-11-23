@@ -1,0 +1,4 @@
+family,n_tests,contrasts,metrics
+H1,15,P_clean vs B1; A1_clean vs B1; P_clean vs A1_clean,"spearman_rho, kendall_tau, utility_mae, weight_mae, preference_regret"
+H2,15,P_corrupted vs A1_corrupted; P_corrupted vs B1; A1_corrupted vs B1,"spearman_rho, kendall_tau, utility_mae, weight_mae, preference_regret"
+H3,50,P_clean vs B1; A1_clean vs B1; P_corrupted vs A1_corrupted; P_corrupted vs B1; P_clean vs B0,"final_step, operator_utility, provider_utility, social_welfare, delivered_flexibility_kw, delivered_flexibility_energy_kwh, residual_unserved_energy_proxy_kwh, avoided_unserved_energy_proxy_kwh, unserved_energy_reduction_fraction, flexibility_cost_eur"

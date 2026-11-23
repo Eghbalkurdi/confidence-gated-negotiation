@@ -1,0 +1,70 @@
+{
+  "reported run (200)": {
+    "extractions": 200,
+    "non_null_items_checked": 175,
+    "items_matched_without_normalization": 175,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 100,
+    "updates_with_check": 100,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "repeated run 1 (200)": {
+    "extractions": 200,
+    "non_null_items_checked": 175,
+    "items_matched_without_normalization": 175,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 100,
+    "updates_with_check": 100,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "repeated run 2 (200)": {
+    "extractions": 200,
+    "non_null_items_checked": 175,
+    "items_matched_without_normalization": 175,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 100,
+    "updates_with_check": 100,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "repeated run 3 (200)": {
+    "extractions": 200,
+    "non_null_items_checked": 175,
+    "items_matched_without_normalization": 175,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 100,
+    "updates_with_check": 100,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "plausible-error test (25)": {
+    "extractions": 25,
+    "non_null_items_checked": 25,
+    "items_matched_without_normalization": 25,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 20,
+    "updates_with_check": 20,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "hard-message test (120)": {
+    "extractions": 120,
+    "non_null_items_checked": 100,
+    "items_matched_without_normalization": 100,
+    "extractions_failing_span_check": 0,
+    "updates_without_check": 95,
+    "updates_with_check": 95,
+    "decisions_changed_by_check": 0,
+    "gate_values_changed_by_check": 0,
+    "reproduction_mismatches_vs_logged": 0
+  },
+  "negotiations_unchanged": true,
+  "unit_tests_passed": "10/10"
+}

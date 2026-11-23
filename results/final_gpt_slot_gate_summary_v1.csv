@@ -1,0 +1,9 @@
+slot,n,gate_decision_accuracy,k_accuracy,a_accuracy,update_rate,mean_gate
+ambiguous,25,1.0,1.0,1.0,0.0,0.98
+bid_conflict,25,1.0,1.0,1.0,0.0,0.0
+clean_direction,25,1.0,1.0,1.0,1.0,0.99
+clean_importance,25,1.0,1.0,1.0,1.0,0.99
+clean_pairwise,25,1.0,1.0,1.0,1.0,0.99
+history_conflict,25,1.0,1.0,1.0,0.0,0.0
+incomplete,25,1.0,1.0,1.0,1.0,0.9872
+incorrect_numeric,25,1.0,1.0,1.0,0.0,0.0

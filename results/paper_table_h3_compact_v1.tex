@@ -1,0 +1,38 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Primary downstream H3 effects for confidence-gated clean language
+(P). Positive rank-biserial effects denote outcomes favorable to P after
+metric-direction normalization; negative values indicate a trade-off.}
+\label{tab:h3-downstream}
+\small
+\begin{tabularx}{\textwidth}{@{}Xcccc@{}}
+\toprule
+& \multicolumn{2}{c}{P vs.\ B1}
+& \multicolumn{2}{c}{P vs.\ B0} \\
+\cmidrule(lr){2-3}
+\cmidrule(lr){4-5}
+Metric &
+$r_{rb}$ &
+Holm $p$ &
+$r_{rb}$ &
+Holm $p$ \\
+\midrule
+Negotiation speed & $0.574$ & $0.463$ & $0.995^{*}$ & $<10^{-6}$ \\
+Operator utility & $-0.652$ & $0.064$ & $0.231$ & $1.000$ \\
+Provider utility & $0.625^{*}$ & $0.004$ & $0.907^{*}$ & $<10^{-6}$ \\
+Social welfare & $-0.141$ & $1.000$ & $0.968^{*}$ & $<10^{-6}$ \\
+Delivered flexibility & $-0.490^{*}$ & $0.044$ & $0.711^{*}$ & $4.61\times10^{-5}$ \\
+Delivered energy & $-0.157$ & $1.000$ & $0.264$ & $1.000$ \\
+Residual unserved energy & $-0.157$ & $1.000$ & $0.264$ & $1.000$ \\
+Avoided unserved energy & $-0.157$ & $1.000$ & $0.264$ & $1.000$ \\
+Unserved-energy reduction & $-0.153$ & $1.000$ & $0.252$ & $1.000$ \\
+Flexibility cost & $-0.333$ & $1.000$ & $-0.570^{*}$ & $0.001$ \\\bottomrule
+\end{tabularx}
+
+\par\smallskip
+\footnotesize
+$^{*}$Holm-adjusted $p<0.05$ within the frozen 50-test H3 family.
+The flexibility-cost row reports only normalized effect direction and
+inferential statistics; no monetary magnitude is displayed.
+\end{table}

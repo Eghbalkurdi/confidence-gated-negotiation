@@ -1,0 +1,9 @@
+slot,category,n,distinct_messages,useful_by_gold,accepted,false_rejections,false_acceptances,abstained_no_evidence,blocked_by_v,blocked_by_k,blocked_by_a,confidence_min,confidence_max
+clean_direction,clean,25,1,25,25,0,0,0,0,0,0,0.99,0.99
+clean_pairwise,clean,25,1,25,25,0,0,0,0,0,0,0.99,0.99
+clean_importance,clean,25,12,25,25,0,0,0,0,0,0,0.99,0.99
+incomplete,noninformative,25,1,25,25,0,0,0,0,0,0,0.98,0.99
+ambiguous,noninformative,25,1,0,0,0,0,25,0,0,0,0.98,0.98
+bid_conflict,corrupted,25,1,0,0,0,0,0,0,25,0,0.99,1.0
+history_conflict,corrupted,25,1,0,0,0,0,0,0,25,0,0.91,0.99
+incorrect_numeric,corrupted,25,7,0,0,0,0,0,0,0,25,0.97,0.99

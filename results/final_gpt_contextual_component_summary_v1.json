@@ -1,0 +1,8 @@
+{
+  "primary_exact_semantic_accuracy": 0.905,
+  "context_aware_core_semantic_accuracy": 1.0,
+  "core_semantic_failures": 0,
+  "incorrect_numeric_constraint_status_accuracy": 0.24,
+  "constraint_only_status_accuracy": 0.62,
+  "note": "Unit is ignored for preferred-direction evidence when no explicit numeric value is present, matching the frozen primary semantic evaluation rule."
+}

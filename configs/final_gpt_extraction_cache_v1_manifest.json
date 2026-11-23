@@ -1,0 +1,11 @@
+{
+  "cache_name": "final_gpt_extraction_cache_v1",
+  "n_predictions": 200,
+  "gold_corpus_sha256": "faf2f57fd5a578b812da9f1540dda342fe7fcc80e7209fe7750983bc9d5602b6",
+  "prompt_sha256": "d4028b7a5a41b2a36eefbeabbcc4fd7dece6b1f849ffb1d96297f91e661e97d7",
+  "requested_model": "gpt-5.6-terra",
+  "cache_sha256": "a27b06eab581879d3c9e26718c64dbe28f412da3576a6d0814625c5d6232ef6e",
+  "all_sample_hashes_verified": true,
+  "all_predictions_schema_valid": true,
+  "additional_api_calls_required": false
+}
