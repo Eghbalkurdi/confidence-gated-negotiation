@@ -17,11 +17,22 @@ Code, frozen inputs, and results for the article *Confidence-Gated LLM-Augmented
 
 The reported negotiations use the cached extractions in `results/final_gpt_extraction_cache_v1.jsonl`, so they can be rerun without API access.
 
-**In Google Colab** (as in the study):
+**The notebook is the development record, not a script.** It was executed interactively in Google Colab, and the order of execution differs from the order of the cells:
+
+- **Validator V2.** Cells 177–183 add the feasibility-aware validator integration (V2, frozen on 17 Aug 2026; `configs/final_validator_integration_v2.json`). With V2, when every candidate that meets the operator's aspiration is hard-invalid, the operator continues to the ranked rational fallback instead of reaching a dead end. The validator policy itself is unchanged. Cell 183 rebinds the operator classes to their V2 versions and backs up the 18 runs completed with V1 (`results/final_canonical_evaluation_pre_validator_v2.csv`).
+- **Canonical evaluation.** The evaluation in cell 173 was then run again, after cells 177–183. All 450 reported runs in `results/final_canonical_evaluation_v1.csv` therefore use V2. Running the cells in their listed order would run the evaluation with V1.
+- **Stored error outputs.** The outputs of cells 160, 161, 175 and 181–183 show `NameError`, and cell 64 shows an `AssertionError` from an early development test of B1. These come from a later, partial Colab session in which those cells were run without the cells that define their inputs. They do not affect the stored results. A top-to-bottom "Run all" stops at cell 64.
+- **Abandoned design.** `results/final_negotiation_evaluation_*_v1` (60 of 4,500 runs) belong to an earlier, larger design that was abandoned in favour of the 450-run canonical evaluation (cell 173). The article does not use them.
+
+**To rerun the canonical evaluation in Colab:**
 
 1. Copy this folder to Google Drive as `MyDrive/Confidence_Gated_SmartGrid_Negotiation`.
 2. To call the extractor again, add an OpenAI key as the Colab secret `OPENAI_API_KEY`. Cached runs do not need it.
-3. Run the notebook from top to bottom. The first cell installs the pinned packages (`negmas==0.15.7`, `pandapower==3.5.4`).
+3. Run cells 0–63 and 65–172 in order, skipping the development test in cell 64. The first cell installs the pinned packages (`negmas==0.15.7`, `pandapower==3.5.4`).
+4. Run cells 177–183 to switch to validator V2.
+5. Move `results/final_canonical_evaluation_v1.csv` aside, then run cell 173. The cell resumes from that file and skips completed runs, so it must start without it.
+
+Cell numbers count every cell, code or text, from 0 in file order. This sequence follows the recorded execution and has not been re-executed end to end for this release. The stored results, and every analysis in `revision_cells/`, need none of this. They read the frozen files directly.
 
 **Locally**, after `pip install -r requirements.txt`:
 
