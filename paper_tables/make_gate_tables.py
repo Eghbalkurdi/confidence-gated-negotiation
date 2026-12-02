@@ -4,8 +4,10 @@ and span_grounding_cell.py.
 
 Usage: python make_gate_tables.py <results_dir> <output.tex>
 """
+import json
 import re
 import sys
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 import pandas as pd
@@ -14,6 +16,11 @@ SLOT_LABEL = {"clean_direction": "Clean: direction", "clean_pairwise": "Clean: p
               "clean_importance": "Clean: importance", "incomplete": "Incomplete",
               "ambiguous": "Ambiguous", "bid_conflict": "Bid conflict",
               "history_conflict": "History conflict", "incorrect_numeric": "Incorrect number"}
+
+
+def half_up(v, places=4):
+    """Round half up after removing float noise (0.99 * 0.025 prints 0.0248, as in the worked example)."""
+    return str(Decimal(f"{v:.10f}").quantize(Decimal(1).scaleb(-places), ROUND_HALF_UP))
 
 
 def conf_range(lo, hi):
@@ -96,21 +103,24 @@ def table_s7(records, messages):
         a_rows.append(f"{LLM_CASE[case]} & ``{g['message'].iloc[0]}'' & {len(g)} & "
                       f"{conf_range(g['c_t'].min(), g['c_t'].max())} & {g['k_t'].iloc[0]:.0f} & "
                       f"{g['a_t'].iloc[0]:.0f} & {int(g['accepted'].sum())}/{len(g)} & "
-                      f"{g['max_change'].max():.4f} \\\\")
+                      f"{half_up(g['max_change'].max())} \\\\")
     b_rows = []
     for i, r in enumerate(records.itertuples(), start=1):
         change = max(r.max_weight_change, r.max_value_change)
         b_rows.append(f"Record {i} & {r.description[0].upper() + r.description[1:]} & 1 & {r.confidence:.2f} & "
-                      f"{r.k_t:.0f} & {r.a_t:.0f} & {int(r.accepted)}/1 & {change:.4f} \\\\")
+                      f"{r.k_t:.0f} & {r.a_t:.0f} & {int(r.accepted)}/1 & {half_up(change)} \\\\")
     written = int(messages["states_claim"].sum())
+    control = messages["k_t"] == 0
+    assert control.sum() == 5 and messages.loc[~control, "accepted"].all(), "expected 20 consistent + 5 controls"
     return "\n".join([
         r"\begin{table}[t]", r"\centering",
         r"\caption{Confidently wrong but plausible evidence (added in the revision). Panel A: "
         rf"{len(messages)} author-written natural-language messages ({messages['message'].nunique()} "
-        r"distinct texts) that are "
+        rf"distinct texts) for five held-out providers: {int((~control).sum())} are "
         r"false with respect to the provider's true preferences but consistent with the live offer, the "
-        r"history, and the verified capacity, sent through the frozen extractor, the gate, and the update "
-        rf"for five held-out providers (the message shown is for provider~5); {written} of {len(messages)} "
+        rf"history, and the verified capacity, and {int(control.sum())} controls repeat the limit claim with "
+        r"a live offer above it. Each was sent through the frozen extractor, the gate, and the update "
+        rf"(the message shown is for provider~5); {written} of {len(messages)} "
         r"messages were extracted as written. Panel B: structured records sent directly through the gate "
         r"and update (test provider with 400~kW capacity; live offer 250~kW unless stated). Max change: "
         r"largest change of any issue weight or value evaluation after one message ($\eta_l=0.025$).}",
@@ -226,6 +236,59 @@ def table_s10(tests, records):
         r"\end{table}"])
 
 
+NEGOTIATION_GROUPS = ["clean_direction", "clean_pairwise", "clean_importance",
+                      "bid_conflict", "history_conflict", "incorrect_numeric"]
+
+
+def table_s11(summary, per_sample):
+    runs = {(r["dataset"], r["run"]): r for r in summary["per_run"]}
+    pairs = {(p["dataset"], p["pair"]): p for p in summary["paired"]}
+
+    def row(label, n, before, after, p):
+        return (f"{label} & {n} & {before} $\\to$ {after} & {p['gate_flips']} & {p['content_differs']} & "
+                f"{p['confidence_changed']} & {p['update_differs']} \\\\")
+
+    def subset_row(label, d):
+        r = {"gate_flips": int((d["accepted_opaque"] != d["accepted_r0"]).sum()),
+             "content_differs": int((~d["content_same_as_reported"]).sum()),
+             "confidence_changed": int((d["confidence_opaque"] != d["confidence_r0"]).sum()),
+             "update_differs": int((~d["update_same_as_reported"]).sum())}
+        return row(label, len(d), int(d["correct_r0"].sum()), int(d["correct_opaque"].sum()), r)
+
+    corpus = per_sample[per_sample["dataset"] == "corpus"]
+    neg = corpus[corpus["group"].isin(NEGOTIATION_GROUPS)]
+    clean = neg[neg["group"].str.startswith("clean")]
+    neg_pair = next(p for p in summary["paired_negotiation_messages"] if p["pair"] == "r0 vs opaque")
+    assert len(neg) == neg_pair["n"] == 150 and int((~neg["content_same_as_reported"]).sum()) == neg_pair["content_differs"]
+    assert summary["calls"] == len(per_sample) == 345
+    a_rows = [row("Corpus", 200, runs["corpus", "r0"]["correct"], runs["corpus", "opaque"]["correct"],
+                  pairs["corpus", "r0 vs opaque"]),
+              subset_row(r"\quad used in the negotiations", neg),
+              subset_row(r"\quad\quad of which clean", clean),
+              row("Hard messages (Table~S9)", 120, runs["hard", "r0"]["correct"], runs["hard", "opaque"]["correct"],
+                  pairs["hard", "r0 vs opaque"]),
+              row("Plausible errors (Table~S7)", 25, runs["plausible", "r0"]["correct"],
+                  runs["plausible", "opaque"]["correct"], pairs["plausible", "r0 vs opaque"])]
+    b_rows = [row(f"Corpus, repeated run {k}", 200, runs["corpus", "r0"]["correct"], runs["corpus", f"r{k}"]["correct"],
+                  pairs["corpus", f"r0 vs r{k}"]) for k in (1, 2, 3)]
+    return "\n".join([
+        r"\begin{table}[t]", r"\centering",
+        r"\caption{Extraction with opaque sample identifiers (added in the revision). In the reported runs, the "
+        r"sample identifier sent with each message named or coded its category; the rerun replaced it with a random code "
+        r"and left the message, offer, context, prompt, model, and settings unchanged. Each row compares a run "
+        r"with the reported extractions. Exact match: scored as in Table~I for the corpus and as in Tables~S7 "
+        r"and~S9 for the added tests. Gate: P's accept or reject decision, span check included. Records: "
+        r"evidence fields differ. Updates: P's language update from a neutral opponent model differs. Panel~B: "
+        r"repeated runs with the original identifiers, for comparison.}",
+        r"\label{tab:opaque-ids}", r"\footnotesize",
+        r"\begin{tabular}{@{}lrcrrrr@{}}", r"\toprule",
+        r"Messages & $n$ & Exact match & Gate & Records & Confidences & Updates \\",
+        r" & & & changed & changed & changed & changed \\", r"\midrule",
+        r"\multicolumn{7}{@{}l}{\textit{A. Opaque identifiers}} \\", *a_rows, r"\midrule",
+        r"\multicolumn{7}{@{}l}{\textit{B. Original identifiers, repeated}} \\", *b_rows,
+        r"\bottomrule", r"\end{tabular}", r"\end{table}"])
+
+
 def main(results_dir, out_path):
     r = Path(results_dir)
     gate = pd.read_csv(r / "gate_by_slot_v1.csv", index_col=0)
@@ -237,11 +300,13 @@ def main(results_dir, out_path):
     hard = pd.read_csv(r / "hard_message_confidence_tests_v1.csv")
     span_tests = pd.read_csv(r / "span_grounding_tests_v1.csv")
     span_records = pd.read_csv(r / "span_grounding_records_v1.csv")
+    opaque = json.loads((r / "opaque_id_rerun_summary_v1.json").read_text(encoding="utf-8"))
+    opaque_rows = pd.read_csv(r / "opaque_id_rerun_per_sample_v1.csv")
     parts = ["% Generated by make_gate_tables.py from the outputs of the revision cells.",
-             "% The first table goes in the main text (new results subsection); S6-S10 go in the supplement.", "",
+             "% The first table goes in the main text (new results subsection); S6-S11 go in the supplement.", "",
              table_iv(gate, calib), "", table_s6(ablation, sweep), "",
              table_s7(plausible, plausible_llm), "", table_s8(), "", table_s9(hard), "",
-             table_s10(span_tests, span_records)]
+             table_s10(span_tests, span_records), "", table_s11(opaque, opaque_rows)]
     Path(out_path).write_text("\n".join(parts) + "\n", encoding="utf-8")
 
 

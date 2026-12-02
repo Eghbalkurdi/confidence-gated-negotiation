@@ -102,7 +102,7 @@ freeze = json.load(open(PROJECT / "configs" / "development_freeze_v1.json", enco
 g = {"__name__": "__main__", "BaseModel": BaseModel, "ConfigDict": ConfigDict, "Field": Field,
      "ValidationError": ValidationError, "model_validator": model_validator,
      "Optional": Optional, "List": List, "Literal": Literal, "np": np, "pd": pd, "copy": copy,
-     "PROJECT": PROJECT,
+     "PROJECT": PROJECT, "CELL_DIR": HERE,
      "ISSUES": freeze["negotiation"]["issues"],
      "LANG_ETA": freeze["language_fusion"]["eta_lang"],
      "profiles": pd.read_csv(PROJECT / "data" / "provider_profiles_v0.csv"),

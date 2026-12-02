@@ -19,20 +19,21 @@ The reported negotiations use the cached extractions in `results/final_gpt_extra
 
 **The notebook is the development record, not a script.** It was executed interactively in Google Colab, and the order of execution differs from the order of the cells:
 
-- **Validator V2.** Cells 177–183 add the feasibility-aware validator integration (V2, frozen on 17 Aug 2026; `configs/final_validator_integration_v2.json`). With V2, when every candidate that meets the operator's aspiration is hard-invalid, the operator continues to the ranked rational fallback instead of reaching a dead end. The validator policy itself is unchanged. Cell 183 rebinds the operator classes to their V2 versions and backs up the 18 runs completed with V1 (`results/final_canonical_evaluation_pre_validator_v2.csv`).
-- **Canonical evaluation.** The evaluation in cell 173 was then run again, after cells 177–183. All 450 reported runs in `results/final_canonical_evaluation_v1.csv` therefore use V2. Running the cells in their listed order would run the evaluation with V1.
+- **Validator V2.** Cells 177–183 add the feasibility-aware validator integration (V2, frozen on 17 Aug 2026; `configs/final_validator_integration_v2.json`). With V2, when every candidate that meets the operator's aspiration is hard-invalid, the operator continues to the ranked rational fallback instead of reaching a dead end. The validator policy itself is unchanged. Cell 183 rebinds the operator classes to their V2 versions and backs up the 18 runs completed with V1 (`results/final_canonical_evaluation_pre_validator_v2.csv`). Under V1, the 12 medium- and high-severity runs among them had ended without agreement.
+- **Canonical evaluation.** The evaluation in cell 173 was then run again, after cells 177–183. Of the 450 reported runs in `results/final_canonical_evaluation_v1.csv`, 444 ran under V2 (the 12 recomputed runs and the 432 later ones); the 6 low-severity runs kept from V1 are identical under V2.
 - **Stored error outputs.** The outputs of cells 160, 161, 175 and 181–183 show `NameError`, and cell 64 shows an `AssertionError` from an early development test of B1. These come from a later, partial Colab session in which those cells were run without the cells that define their inputs. They do not affect the stored results. A top-to-bottom "Run all" stops at cell 64.
-- **Abandoned design.** `results/final_negotiation_evaluation_*_v1` (60 of 4,500 runs) belong to an earlier, larger design that was abandoned in favour of the 450-run canonical evaluation (cell 173). The article does not use them.
+- **First ten-seed runs.** `results/final_negotiation_evaluation_v1.csv` holds the first 60 runs of the frozen ten-seed design (provider 5, low severity, 10 seeds × 6 methods). Every metric was identical across the ten seeds, which led to the one-seed determinism policy (`configs/final_determinism_policy_v1.json`) and the 450-run canonical evaluation. The article's statistics do not use these runs.
+- **Pipeline check.** `results/unseen_B0_B1_pipeline_smoke_v1.csv` holds the B0 and B1 runs for providers 5 and 6 made after the protocol was frozen (`configs/unseen_pipeline_smoke_audit_v1.json`). No parameter was changed on them.
 
-**To rerun the canonical evaluation in Colab:**
+The supplementary material of the article (Protocol history) describes these steps and a sensitivity analysis without providers 5 and 6.
 
-1. Copy this folder to Google Drive as `MyDrive/Confidence_Gated_SmartGrid_Negotiation`.
-2. To call the extractor again, add an OpenAI key as the Colab secret `OPENAI_API_KEY`. Cached runs do not need it.
-3. Run cells 0–63 and 65–172 in order, skipping the development test in cell 64. The first cell installs the pinned packages (`negmas==0.15.7`, `pandapower==3.5.4`).
-4. Run cells 177–183 to switch to validator V2.
-5. Move `results/final_canonical_evaluation_v1.csv` aside, then run cell 173. The cell resumes from that file and skips completed runs, so it must start without it.
+**Provenance.** The stored results are the outputs of that interactive session. Neither the listed nor the recorded order of the cells reruns the canonical evaluation without changes: for example, cell 183 asserts that the results file holds exactly the 18 runs completed under V1, which held only at that point of the original session. The full sequence has not been re-executed for this release, so no rerun recipe for the canonical evaluation is given. The stored results can be checked without rerunning it:
 
-Cell numbers count every cell, code or text, from 0 in file order. This sequence follows the recorded execution and has not been re-executed end to end for this release. The stored results, and every analysis in `revision_cells/`, need none of this. They read the frozen files directly.
+- `revision_cells/run_cells_locally.py` (below) loads the gate, schema, and validator definitions from the notebook and checks that they reproduce all 200 logged gate decisions.
+- `revision_cells/provider_level_stats_cell.py` recomputes every frozen scenario-level test from the per-run results. Counts and Holm decisions agree with the notebook's export (`results/paper_table_h*_v1.csv`) in all 80 tests; the largest difference in a Holm-adjusted p-value is 1.5 × 10⁻⁶, because differences below 10⁻¹² are treated as ties.
+- The scripts in `paper_tables/` rebuild every table of the article, and Supplementary Fig. S1, from `results/`.
+
+Cell numbers count every cell, code or text, from 0 in file order. The cells need the pinned packages in `requirements.txt` (`negmas==0.15.7`, `pandapower==3.5.4`); new extractor calls need an OpenAI key in `OPENAI_API_KEY`.
 
 **Locally**, after `pip install -r requirements.txt`:
 
@@ -40,7 +41,7 @@ Cell numbers count every cell, code or text, from 0 in file order. This sequence
 python -P revision_cells/run_cells_locally.py notebook/Confidence_Gated_Negotiation_Implementation.ipynb .
 ```
 
-The runner loads the gate, schema, and validator definitions from the notebook. It checks that they reproduce all 200 logged gate decisions, then runs the revision cells that need no API. Inputs are copied to `revision_cells/local_run/` first, so the originals are never written. Add `--api 3` to also run the three cells that call the extractor, capped at 3 USD at the notebook's prices.
+The runner loads the gate, schema, and validator definitions from the notebook. It checks that they reproduce all 200 logged gate decisions, then runs the revision cells that need no API. Inputs are copied to `revision_cells/local_run/` first, so the originals are never written. Add `--api 3` to also run the cells that call the extractor, capped at 3 USD at the notebook's prices, and `--only <cell>.py` to run one cell. If NumPy fails with an OpenBLAS memory error on Windows, set `OPENBLAS_NUM_THREADS=1`.
 
 ## Revision cells (`revision_cells/`)
 
@@ -55,24 +56,29 @@ Run them in Colab as new cells after the notebook, in this order. Each one write
 | `llm_stability_rerun_cell.py` | Three repeated extraction runs, latency and cost (API) |
 | `plausible_error_llm_cell.py` | 25 author-written plausible but false messages (Table S7, panel A; API) |
 | `hard_message_confidence_cell.py` | 120 author-written messages at six levels of reading difficulty (Table S9; API) |
+| `opaque_id_rerun_cell.py` | All 345 reported extractions repeated with opaque sample identifiers (Table S11; API) |
 
-The author-written test messages are defined in the last two cells. Their extractions are stored in `results/plausible_error_llm_records_v1.jsonl` and `results/hard_message_confidence_records_v1.jsonl`.
+The author-written test messages are defined in `plausible_error_llm_cell.py` and `hard_message_confidence_cell.py`. Their extractions are stored in `results/plausible_error_llm_records_v1.jsonl` and `results/hard_message_confidence_records_v1.jsonl`.
 
-`paper_tables/make_stats_tables.py` and `paper_tables/make_gate_tables.py` build the LaTeX tables from these outputs:
+`opaque_id_rerun_cell.py` addresses one input of the extractor: every call sends a sample identifier, and in the reported runs it named the message category (for example `FINAL_P005_BID_CONFLICT`). The cell rebuilds the 345 inputs from the stored files, checks that messages and offers equal the stored ones, replaces only the identifier by a random code (`M` and six hex digits, seed 20261202), and repeats each call with the same prompt, model, and settings. It writes `results/opaque_id_rerun_records_v1.jsonl`, `results/opaque_id_rerun_per_sample_v1.csv`, and `results/opaque_id_rerun_summary_v1.json`. Every gate decision was unchanged.
+
+The scripts in `paper_tables/` build the LaTeX tables and Supplementary Fig. S1 from these outputs:
 
 ```bash
 python paper_tables/make_stats_tables.py results/provider_level_sensitivity_v1.csv stats_tables.tex
 python paper_tables/make_gate_tables.py results gate_tables.tex
+python paper_tables/make_fig_s1.py results/provider_level_sensitivity_v1.csv results/final_canonical_evaluation_v1.csv fig_s1_results.pdf
 ```
 
 ## Extractor
 
-All reported extractions used `gpt-5.6-terra` through the OpenAI Responses API, with low reasoning effort and schema-constrained output. No sampling parameters were set. The system prompt is `revision_cells/EXTRACTION_PROMPT.txt`. Its SHA-256 hash, `d4028b7a5a41b2a36eefbeabbcc4fd7dece6b1f849ffb1d96297f91e661e97d7`, is stored with every cached output. New API calls can return slightly different extractions; the repeated runs in `results/llm_stability_*` quantify this.
+All reported extractions used `gpt-5.6-terra` through the OpenAI Responses API, with low reasoning effort and schema-constrained output. No sampling parameters were set. The system prompt is `revision_cells/EXTRACTION_PROMPT.txt`. Its SHA-256 hash, `d4028b7a5a41b2a36eefbeabbcc4fd7dece6b1f849ffb1d96297f91e661e97d7`, is stored with every corpus extraction and every record of the opaque-identifier rerun; the cells for Tables S7 and S9 check it before any call. New API calls can return slightly different extractions; the repeated runs in `results/llm_stability_*` quantify this.
 
 ## Notes
 
 - Provider utilities, the language corpus, and its gold labels are synthetic; see the article's Limitations.
 - The negotiation results do not depend on new API calls: every negotiation reuses the 200 cached extractions.
+- In `results/final_canonical_evaluation_v1.csv`, `language_events` counts the provider messages a run reached, and `language_update_events` counts language updates that changed a model parameter. An accepted record can change nothing: in 24 of the 75 A1 runs with corrupted language, the incorrect-number record claims a maximum at or above 900 kW, the largest power in the issue domain, so A1 accepted three records but changed parameters only twice.
 
 ## License
 
