@@ -15,7 +15,7 @@ Code, frozen inputs, and results for the article *Confidence-Gated LLM-Augmented
 
 ## Reproducing the reported results
 
-The reported negotiations use the cached extractions in `results/final_gpt_extraction_cache_v1.jsonl`, so they can be rerun without API access.
+The reported negotiations used the cached extractions in `results/final_gpt_extraction_cache_v1.jsonl` and made no API calls. They have not been re-executed for this release (see **Provenance** below): the release supports offline checks of the archived gate decisions, statistics, and tables, but regenerating the 450 negotiation trajectories has not been verified.
 
 **The notebook is the development record, not a script.** It was executed interactively in Google Colab, and the order of execution differs from the order of the cells:
 
@@ -41,11 +41,11 @@ Cell numbers count every cell, code or text, from 0 in file order. The cells nee
 python -P revision_cells/run_cells_locally.py notebook/Confidence_Gated_Negotiation_Implementation.ipynb .
 ```
 
-The runner loads the gate, schema, and validator definitions from the notebook. It checks that they reproduce all 200 logged gate decisions, then runs the revision cells that need no API. Inputs are copied to `revision_cells/local_run/` first, so the originals are never written. Add `--api 3` to also run the cells that call the extractor, capped at 3 USD at the notebook's prices, and `--only <cell>.py` to run one cell. If NumPy fails with an OpenBLAS memory error on Windows, set `OPENBLAS_NUM_THREADS=1`.
+The runner loads the gate, schema, and validator definitions from the notebook. It checks that they reproduce all 200 logged gate decisions, then runs the revision cells that need no API. Inputs are copied to `revision_cells/local_run/` first, so the originals are never written. Add `--api 3` to also run the three cells that call the extractor for the repeated runs and Tables S7 and S9, capped at 3 USD at the notebook's prices, and `--only <cell>.py` to run one cell; the opaque-identifier rerun runs only this way (`--only opaque_id_rerun_cell.py --api 3`). If NumPy fails with an OpenBLAS memory error on Windows, set `OPENBLAS_NUM_THREADS=1`.
 
 ## Revision cells (`revision_cells/`)
 
-Run them in Colab as new cells after the notebook, in this order. Each one writes its outputs to `results/`.
+The local runner above runs them in this order and writes their outputs to `results/` of its working copy; the stored outputs in `results/` were produced this way. Running them as Colab cells after the notebook has not been tested.
 
 | Cell | Article |
 |---|---|
@@ -60,7 +60,7 @@ Run them in Colab as new cells after the notebook, in this order. Each one write
 
 The author-written test messages are defined in `plausible_error_llm_cell.py` and `hard_message_confidence_cell.py`. Their extractions are stored in `results/plausible_error_llm_records_v1.jsonl` and `results/hard_message_confidence_records_v1.jsonl`.
 
-`opaque_id_rerun_cell.py` addresses one input of the extractor: every call sends a sample identifier, and in the reported runs it named the message category (for example `FINAL_P005_BID_CONFLICT`). The cell rebuilds the 345 inputs from the stored files, checks that messages and offers equal the stored ones, replaces only the identifier by a random code (`M` and six hex digits, seed 20261202), and repeats each call with the same prompt, model, and settings. It writes `results/opaque_id_rerun_records_v1.jsonl`, `results/opaque_id_rerun_per_sample_v1.csv`, and `results/opaque_id_rerun_summary_v1.json`. Every gate decision was unchanged.
+`opaque_id_rerun_cell.py` addresses one input of the extractor: every call sends a sample identifier, and in the reported runs it named the message category (for example `FINAL_P005_BID_CONFLICT`). The cell rebuilds the 345 inputs from the stored files, checks that messages and offers equal the stored ones, replaces only the identifier by a random code (`M` and six hex digits, seed 20261202), and repeats each call with the same prompt, model, and settings. It writes `results/opaque_id_rerun_records_v1.jsonl`, `results/opaque_id_rerun_per_sample_v1.csv`, and `results/opaque_id_rerun_summary_v1.json`. Every gate decision was unchanged. Six corpus records and 30 confidences changed, as between repeated runs with the original identifiers. None belong to the clean messages used in the negotiations, so P's negotiations are unaffected; A1's corrupted-language negotiations, whose 75 messages include 15 changed ones, were not rerun.
 
 The scripts in `paper_tables/` build the LaTeX tables and Supplementary Fig. S1 from these outputs:
 

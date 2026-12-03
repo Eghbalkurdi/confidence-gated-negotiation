@@ -1,15 +1,16 @@
-"""Run the four revision cells outside Colab, with the notebook's own definitions.
+"""Run the revision cells outside Colab, with the notebook's own definitions.
 
 Usage:
     python -P run_cells_locally.py <notebook.ipynb> <project_dir> [--api [MAX_USD]] [--only CELL.py]
 
-<project_dir> is the Drive folder Confidence_Gated_SmartGrid_Negotiation (results/, data/,
-configs/). It is only read: results, data and configs are copied to ./local_run next to
-this file, and the cells read and write there.
+<project_dir> holds results/, data/ and configs/ (the release root, or the Drive folder
+Confidence_Gated_SmartGrid_Negotiation). It is only read: results, data and configs are copied
+to ./local_run next to this file, and the cells read and write there.
 
-Without --api, the three cells that need no API run (validator, statistics, gate tables).
-With --api, the extraction rerun cell also runs, using OPENAI_API_KEY from the environment;
-it stops calling the API once the cost at the notebook's prices passes MAX_USD (default 3).
+Without --api, the four cells that need no API run (validator, statistics, gate tables, span
+check). With --api, the three extractor cells also run (repeated runs, Tables S7 and S9), using
+OPENAI_API_KEY from the environment; API calls stop once the cost at the notebook's prices
+passes MAX_USD (default 3). --only runs one cell, e.g. --only opaque_id_rerun_cell.py --api 3.
 """
 import ast
 import copy
