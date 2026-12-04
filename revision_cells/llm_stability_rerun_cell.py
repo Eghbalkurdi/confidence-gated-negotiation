@@ -7,7 +7,7 @@
 #
 # Paste as a new cell at the END of
 # Confidence_Gated_Negotiation_Implementation.ipynb, after running the
-# notebook through cell 132 (final language + gate evaluation).
+# notebook through cell 134 (final language + gate evaluation).
 #
 # Also measures latency and cost of every call and the local gate + update
 # time (Reviewer 2; Reviewer 3, comment 6).
@@ -47,7 +47,7 @@ _needed = [
     "apply_gated_language_update_v4", "ISSUES", "LANG_ETA",
 ]
 _missing = [n for n in _needed if n not in globals()]
-assert not _missing, f"Run the notebook through cell 132 first. Missing: {_missing}"
+assert not _missing, f"Run the notebook through cell 134 first. Missing: {_missing}"
 
 assert hashlib.sha256(
     EXTRACTION_PROMPT.encode("utf-8")
@@ -167,7 +167,7 @@ assert not incomplete, f"Incomplete reruns {incomplete}: run this cell again to 
 
 
 # ------------------------------------------------------------
-# 2. Per-sample evaluation (same logic as cell 132)
+# 2. Per-sample evaluation (same logic as cell 134)
 # ------------------------------------------------------------
 def evaluate_record(sid, record):
     sample = final_sample_lookup[sid]

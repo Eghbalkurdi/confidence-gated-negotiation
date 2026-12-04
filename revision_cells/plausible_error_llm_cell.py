@@ -10,7 +10,7 @@
 # language update from a neutral opponent model.
 #
 # Paste as a new cell at the end of the notebook (after the rerun cell, or
-# after cell 132). 25 API calls. Writes only:
+# after cell 134). 25 API calls. Writes only:
 #   results/plausible_error_llm_tests_v1.csv
 #   results/plausible_error_llm_records_v1.jsonl
 # ============================================================
