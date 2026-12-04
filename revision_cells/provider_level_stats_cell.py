@@ -51,7 +51,7 @@ UNIT = {"final_step": "rounds", "delivered_flexibility_kw": "kW",
         "avoided_unserved_energy_proxy_kwh": "kWh",
         "unserved_energy_reduction_fraction": "fraction",
         "flexibility_cost_eur": "EUR per activation"}
-FAMILIES = {   # frozen families (notebook cell 189)
+FAMILIES = {   # frozen families (notebook cell 270)
     "H1": ([("P_clean", "B1"), ("A1_clean", "B1"), ("P_clean", "A1_clean")], H1_METRICS),
     "H2": ([("P_corrupted", "A1_corrupted"), ("P_corrupted", "B1"),
             ("A1_corrupted", "B1")], H1_METRICS),
@@ -64,7 +64,7 @@ PAPER_TABLES = {"H1": "paper_table_h1_opponent_model_v1.csv",
 
 
 # ------------------------------------------------------------
-# 1. Statistics (same definitions as notebook cell 191)
+# 1. Statistics (same definitions as notebook cell 272)
 # ------------------------------------------------------------
 def holm_adjust(p_values):
     p_values = np.asarray(p_values, dtype=float)

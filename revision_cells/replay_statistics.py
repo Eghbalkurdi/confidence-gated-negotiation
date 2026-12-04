@@ -5,9 +5,9 @@ Usage:
 
 Works in revision_cells/local_run/statistics_replay with a copy of the per-run results
 (<project_dir>/results/final_canonical_evaluation_v1.csv) and makes no API calls. It runs the statistics cells
-(notebook cells 187-195) in order, compares what each cell prints with its stored output, and compares the files
-that cell 195 writes with the released ones. As in the original session, cell 192 stops at its last check after
-it has computed the H2 tests; cell 193 replaces that check.
+(notebook cells 268-276) in order, compares what each cell prints with its stored output, and compares the files
+that cell 276 writes with the released ones. As in the original session, cell 273 stops at its last check after
+it has computed the H2 tests; cell 274 replaces that check.
 """
 import builtins
 import contextlib

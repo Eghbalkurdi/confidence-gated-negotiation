@@ -42,7 +42,9 @@ MAX_USD = float(option("--api", 3.0))
 ONLY = option("--only")                               # run a single cell file
 INPUT_USD_PER_M, OUTPUT_USD_PER_M = 2.00, 12.00      # the notebook's price constants
 
-# Definitions taken from the notebook (last definition of each name wins, as in Colab).
+# Definitions taken from the notebook (last definition of each name wins, as in Colab), up to the
+# continuation after the runtime reset, whose cells rebuilt some of these names.
+RESET = "**Continuation after the runtime reset.**"
 NAMES = ["outcome_to_offer", "validate_hard_offer",
          "LLMExtractedEvidence", "LLMExtractionOutputV2", "APIExtractedEvidence",
          "APIExtractionOutputV2", "norm_num", "semantic_signature", "validate_llm_payload",
@@ -62,6 +64,8 @@ MAGIC = re.compile(r"^\s*(%|!(?!=))")   # Colab magics; a line starting with "!=
 def notebook_definitions(path):
     found = {}
     for cell in json.load(open(path, encoding="utf-8"))["cells"]:
+        if "".join(cell["source"]).startswith(RESET):
+            break
         if cell["cell_type"] != "code":
             continue
         src = "\n".join(line for line in "".join(cell["source"]).splitlines()
