@@ -95,6 +95,10 @@ LLM_CASE = {"W1 importance": "False importance claim", "W2 direction": "False di
             "C1 control": "Control: same limit, below the live offer"}
 
 
+# W4 repeats W1's importance claim (gate_component_tables_cell.py), not the W3 limit printed just above it.
+RECORD_LABEL = {"same false claim with confidence 0.30": "Record 1's false importance claim with confidence 0.30"}
+
+
 def table_s7(records, messages):
     """Panel A: real messages through extractor, gate and update. Panel B: constructed records."""
     a_rows = []
@@ -107,7 +111,8 @@ def table_s7(records, messages):
     b_rows = []
     for i, r in enumerate(records.itertuples(), start=1):
         change = max(r.max_weight_change, r.max_value_change)
-        b_rows.append(f"Record {i} & {r.description[0].upper() + r.description[1:]} & 1 & {r.confidence:.2f} & "
+        desc = RECORD_LABEL.get(r.description, r.description)
+        b_rows.append(f"Record {i} & {desc[0].upper() + desc[1:]} & 1 & {r.confidence:.2f} & "
                       f"{r.k_t:.0f} & {r.a_t:.0f} & {int(r.accepted)}/1 & {half_up(change)} \\\\")
     written = int(messages["states_claim"].sum())
     control = messages["k_t"] == 0
@@ -222,14 +227,15 @@ def table_s10(tests, records):
         r"\caption{Span-grounding check added to the gate in the revision: $v_t=0$ unless every non-null "
         r"evidence item carries a span that occurs in the provider's current message (after normalizing "
         rf"case, whitespace, quotation marks, and hyphens). Panel~A: unit tests; all {int(tests['passed'].sum())} "
-        r"passed. Panel~B: every cached extraction re-scored with and without the check. Spans checked: "
+        r"passed. Panel~B: the 945 extractions made before Table~S11 re-scored with and without the check "
+        r"(the 300 spans of Table~S11 are verbatim as well). Spans checked: "
         r"spans of non-null items; verbatim: matched without normalization. The 450 negotiations reuse the "
         r"200 reported extractions, so every negotiation is unchanged.}",
         r"\label{tab:span-check}", r"\footnotesize",
         r"\textit{A. Unit tests}\par\smallskip",
         r"\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.56\textwidth}ll@{}}", r"\toprule",
         r"Test case & Span check & Update applied \\", r"\midrule", *test_rows, r"\bottomrule", r"\end{tabular}",
-        r"\par\medskip\textit{B. Re-scoring of all cached extractions}\par\smallskip",
+        r"\par\medskip\textit{B. Re-scoring of the extractions made before Table~S11}\par\smallskip",
         r"\begin{tabular}{@{}lrrrrc@{}}", r"\toprule",
         r"Data set & Extractions & Spans checked & Verbatim & Failing & Updates without / with check \\",
         r"\midrule", *data_rows, r"\midrule", data_row("All", records), r"\bottomrule", r"\end{tabular}",
@@ -278,7 +284,7 @@ def table_s11(summary, per_sample):
         r"and left the message, offer, context, prompt, model, and settings unchanged. Each row compares a run "
         r"with the reported extractions. Exact match: scored as in Table~I for the corpus and as in Tables~S7 "
         r"and~S9 for the added tests. Gate: P's accept or reject decision, span check included. Records: "
-        r"evidence fields differ. Updates: P's language update from a neutral opponent model differs. Panel~B: "
+        r"evidence fields other than span and confidence differ. Updates: P's language update from a neutral opponent model differs. Panel~B: "
         r"repeated runs with the original identifiers, for comparison.}",
         r"\label{tab:opaque-ids}", r"\footnotesize",
         r"\begin{tabular}{@{}lrcrrrr@{}}", r"\toprule",

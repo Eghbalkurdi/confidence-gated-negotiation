@@ -6,7 +6,7 @@
 # FINAL_P005_HISTORY_CONFLICT), and the hard-message and plausible-error tests used IDs
 # that name the claim and the difficulty level (for example HARD_P005_limit_underspecified).
 # This cell repeats all 345 extractions with the SAME prompt, model, reasoning effort,
-# schema, live offer, context and message, and replaces only the ID by an opaque one
+# schema, stored offer, context and message, and replaces only the ID by an opaque one
 # (random hex, fixed seed). It then compares the paired outputs with the reported ones and,
 # for the corpus, with the three same-ID repeats of the stability test, which measure how
 # much two identical calls already differ.
